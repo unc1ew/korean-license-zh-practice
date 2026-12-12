@@ -1,0 +1,4590 @@
+{
+  "version": "2026-12-02",
+  "method": "Reuse verified identical official image content at higher source resolution; preserve new wording, answers and inline display width. No generated details.",
+  "questions": [
+    {
+      "bank": "car-new",
+      "id": 681,
+      "original": "8e75655a536b0c3a46dc.webp",
+      "replacement": "7ca1a3447bbf78112237.webp",
+      "originalSize": [
+        449,
+        337
+      ],
+      "replacementSize": [
+        1120,
+        840
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "7ca1a3447bbf78112237.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 230,
+      "coverage": 0.464
+    },
+    {
+      "bank": "car-new",
+      "id": 682,
+      "original": "821c8f0364abca4a639c.webp",
+      "replacement": "62d1d7143cf4077562c1.webp",
+      "originalSize": [
+        480,
+        361
+      ],
+      "replacementSize": [
+        1200,
+        900
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "62d1d7143cf4077562c1.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 244,
+      "coverage": 0.685
+    },
+    {
+      "bank": "car-new",
+      "id": 683,
+      "original": "0c8ea1baf0b6ebc8f26a.webp",
+      "replacement": "88144f3a6ab423740f05.webp",
+      "originalSize": [
+        461,
+        346
+      ],
+      "replacementSize": [
+        1151,
+        864
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "88144f3a6ab423740f05.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 105,
+      "coverage": 0.302
+    },
+    {
+      "bank": "car-new",
+      "id": 684,
+      "original": "0aeac4df187fd7be3a8f.webp",
+      "replacement": "5554a1f38d321d8cd0e7.webp",
+      "originalSize": [
+        480,
+        430
+      ],
+      "replacementSize": [
+        1199,
+        1073
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "5554a1f38d321d8cd0e7.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 180,
+      "coverage": 0.631
+    },
+    {
+      "bank": "car-new",
+      "id": 685,
+      "original": "33e1bd1d2d2941b8f05b.webp",
+      "replacement": "494239c772d36f2418d8.webp",
+      "originalSize": [
+        457,
+        332
+      ],
+      "replacementSize": [
+        1142,
+        828
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "494239c772d36f2418d8.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 202,
+      "coverage": 0.646
+    },
+    {
+      "bank": "car-new",
+      "id": 686,
+      "original": "e0ac26fbb0104c9e59f9.webp",
+      "replacement": "48b606be94bc56c667a2.webp",
+      "originalSize": [
+        456,
+        300
+      ],
+      "replacementSize": [
+        1139,
+        749
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "48b606be94bc56c667a2.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 220,
+      "coverage": 0.792
+    },
+    {
+      "bank": "car-new",
+      "id": 687,
+      "original": "043fadfc50c9569567d3.webp",
+      "replacement": "13b9b1372fc72ca370e6.webp",
+      "originalSize": [
+        458,
+        344
+      ],
+      "replacementSize": [
+        1144,
+        859
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "13b9b1372fc72ca370e6.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 252,
+      "coverage": 0.582
+    },
+    {
+      "bank": "car-new",
+      "id": 688,
+      "original": "7b1197dbc7c5bf7d9947.webp",
+      "replacement": "bb6272589193dba1ecea.webp",
+      "originalSize": [
+        449,
+        322
+      ],
+      "replacementSize": [
+        922,
+        660
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "bb6272589193dba1ecea.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 526,
+      "coverage": 0.814
+    },
+    {
+      "bank": "car-new",
+      "id": 689,
+      "original": "ec2c397a541ab4d4756d.webp",
+      "replacement": "b12219cf7d7def35820a.webp",
+      "originalSize": [
+        445,
+        334
+      ],
+      "replacementSize": [
+        1112,
+        835
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "b12219cf7d7def35820a.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 255,
+      "coverage": 0.459
+    },
+    {
+      "bank": "car-new",
+      "id": 691,
+      "original": "42558410302f034ee455.webp",
+      "replacement": "7962e277d5b31ee822d0.webp",
+      "originalSize": [
+        454,
+        341
+      ],
+      "replacementSize": [
+        1134,
+        850
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "7962e277d5b31ee822d0.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 379,
+      "coverage": 0.801
+    },
+    {
+      "bank": "car-new",
+      "id": 692,
+      "original": "d2a92c9e3dae452c2e9e.webp",
+      "replacement": "6b35b0a5c58c5b6cc2a2.webp",
+      "originalSize": [
+        459,
+        382
+      ],
+      "replacementSize": [
+        1145,
+        952
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "6b35b0a5c58c5b6cc2a2.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 342,
+      "coverage": 0.609
+    },
+    {
+      "bank": "car-new",
+      "id": 693,
+      "original": "c17eac73bbeb3e6f8ddd.webp",
+      "replacement": "54ab4f528a01758a4d41.webp",
+      "originalSize": [
+        446,
+        334
+      ],
+      "replacementSize": [
+        1114,
+        835
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "54ab4f528a01758a4d41.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 273,
+      "coverage": 0.742
+    },
+    {
+      "bank": "car-new",
+      "id": 694,
+      "original": "125e72ba9b1032d86609.webp",
+      "replacement": "bed2e297cfc186128ff3.webp",
+      "originalSize": [
+        465,
+        315
+      ],
+      "replacementSize": [
+        1163,
+        787
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "bed2e297cfc186128ff3.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 226,
+      "coverage": 0.605
+    },
+    {
+      "bank": "car-new",
+      "id": 695,
+      "original": "7d966058ccbc6b7afb45.webp",
+      "replacement": "6eb11f53522c68d3e6a0.webp",
+      "originalSize": [
+        473,
+        312
+      ],
+      "replacementSize": [
+        1181,
+        779
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "6eb11f53522c68d3e6a0.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 258,
+      "coverage": 0.688
+    },
+    {
+      "bank": "car-new",
+      "id": 696,
+      "original": "d3f2dee2821667db9024.webp",
+      "replacement": "80531008c6f07ceeae21.webp",
+      "originalSize": [
+        468,
+        327
+      ],
+      "replacementSize": [
+        1169,
+        815
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "80531008c6f07ceeae21.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 221,
+      "coverage": 0.568
+    },
+    {
+      "bank": "car-new",
+      "id": 697,
+      "original": "8fe813d773a4575ca8ce.webp",
+      "replacement": "6d12b9f3c2d56a8f835a.webp",
+      "originalSize": [
+        465,
+        286
+      ],
+      "replacementSize": [
+        1163,
+        712
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "6d12b9f3c2d56a8f835a.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 169,
+      "coverage": 0.637
+    },
+    {
+      "bank": "car-new",
+      "id": 698,
+      "original": "ea4ef7a4a48f04f79d23.webp",
+      "replacement": "cd291e1f98f161cf0ec9.webp",
+      "originalSize": [
+        471,
+        333
+      ],
+      "replacementSize": [
+        1178,
+        829
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "cd291e1f98f161cf0ec9.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 255,
+      "coverage": 0.753
+    },
+    {
+      "bank": "car-new",
+      "id": 699,
+      "original": "7b55d5c56db87e62980d.webp",
+      "replacement": "ce0faeba5b2ba7bed8d6.webp",
+      "originalSize": [
+        453,
+        337
+      ],
+      "replacementSize": [
+        1132,
+        842
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "ce0faeba5b2ba7bed8d6.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 197,
+      "coverage": 0.717
+    },
+    {
+      "bank": "car-new",
+      "id": 700,
+      "original": "b8a59ec9526f0766ea24.webp",
+      "replacement": "15ea6d746bae03212886.webp",
+      "originalSize": [
+        454,
+        341
+      ],
+      "replacementSize": [
+        817,
+        613
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "15ea6d746bae03212886.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 514,
+      "coverage": 0.766
+    },
+    {
+      "bank": "car-new",
+      "id": 701,
+      "original": "6b3107df5f1c7ca83e37.webp",
+      "replacement": "4f43353e7ccdb7e113f4.webp",
+      "originalSize": [
+        465,
+        320
+      ],
+      "replacementSize": [
+        1163,
+        798
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "4f43353e7ccdb7e113f4.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 123,
+      "coverage": 0.519
+    },
+    {
+      "bank": "car-new",
+      "id": 702,
+      "original": "2128d898da3fd9f853bc.webp",
+      "replacement": "d82ed6d78daf3443709a.webp",
+      "originalSize": [
+        482,
+        369
+      ],
+      "replacementSize": [
+        970,
+        743
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "0b8ce8a218f9472ffdc8.webp",
+      "sourceCrop": [
+        0,
+        0,
+        970,
+        855
+      ],
+      "verification": "visual-review",
+      "inliers": 193,
+      "coverage": 0.678
+    },
+    {
+      "bank": "car-new",
+      "id": 703,
+      "original": "4ddb2283763c740ac6f1.webp",
+      "replacement": "7f5e55d4dafa933dac15.webp",
+      "originalSize": [
+        488,
+        350
+      ],
+      "replacementSize": [
+        926,
+        663
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "7f5e55d4dafa933dac15.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 687,
+      "coverage": 0.844
+    },
+    {
+      "bank": "car-new",
+      "id": 704,
+      "original": "61f511f3c7a9a39858be.webp",
+      "replacement": "5b302962ced6d7c82492.webp",
+      "originalSize": [
+        462,
+        317
+      ],
+      "replacementSize": [
+        1154,
+        790
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "5b302962ced6d7c82492.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 234,
+      "coverage": 0.578
+    },
+    {
+      "bank": "car-new",
+      "id": 705,
+      "original": "13c600ba15af9824c3ac.webp",
+      "replacement": "f97aad95de0ccc8e7e6e.webp",
+      "originalSize": [
+        473,
+        300
+      ],
+      "replacementSize": [
+        1181,
+        748
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "f97aad95de0ccc8e7e6e.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 158,
+      "coverage": 0.533
+    },
+    {
+      "bank": "car-new",
+      "id": 706,
+      "original": "24f0e9dd9b7bb2583986.webp",
+      "replacement": "161b1cb29c16191ee5d3.webp",
+      "originalSize": [
+        468,
+        318
+      ],
+      "replacementSize": [
+        1169,
+        793
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "161b1cb29c16191ee5d3.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 254,
+      "coverage": 0.596
+    },
+    {
+      "bank": "car-new",
+      "id": 707,
+      "original": "a9beab353cf29df1d583.webp",
+      "replacement": "b988cf6284ff3b3520c7.webp",
+      "originalSize": [
+        465,
+        309
+      ],
+      "replacementSize": [
+        1163,
+        772
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "b988cf6284ff3b3520c7.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 214,
+      "coverage": 0.732
+    },
+    {
+      "bank": "car-new",
+      "id": 708,
+      "original": "6bcad79b8f2fb84f25c9.webp",
+      "replacement": "2798d6488140ebdc2668.webp",
+      "originalSize": [
+        464,
+        325
+      ],
+      "replacementSize": [
+        1160,
+        812
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "2798d6488140ebdc2668.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 145,
+      "coverage": 0.547
+    },
+    {
+      "bank": "car-new",
+      "id": 709,
+      "original": "46ee73c919ce5caa9978.webp",
+      "replacement": "d1995246b2aee9e2f958.webp",
+      "originalSize": [
+        456,
+        296
+      ],
+      "replacementSize": [
+        1139,
+        739
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "d1995246b2aee9e2f958.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 176,
+      "coverage": 0.687
+    },
+    {
+      "bank": "car-new",
+      "id": 710,
+      "original": "6975ae23f6851ddcca7f.webp",
+      "replacement": "2dc91ea897d5d8f1a2cc.webp",
+      "originalSize": [
+        467,
+        320
+      ],
+      "replacementSize": [
+        1166,
+        799
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "2dc91ea897d5d8f1a2cc.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 150,
+      "coverage": 0.699
+    },
+    {
+      "bank": "car-new",
+      "id": 711,
+      "original": "01e060dd0c26804ec2ee.webp",
+      "replacement": "2ec1b236c104837782ad.webp",
+      "originalSize": [
+        455,
+        333
+      ],
+      "replacementSize": [
+        1134,
+        830
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "5a029e4570a0e693c04b.webp",
+      "sourceCrop": [
+        188,
+        71,
+        1322,
+        901
+      ],
+      "verification": "feature-registration",
+      "inliers": 160,
+      "coverage": 0.436
+    },
+    {
+      "bank": "car-new",
+      "id": 712,
+      "original": "fb43e0582ce7f046e45f.webp",
+      "replacement": "7a8daaaa4b560dc5bfa6.webp",
+      "originalSize": [
+        458,
+        341
+      ],
+      "replacementSize": [
+        1144,
+        852
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "7a8daaaa4b560dc5bfa6.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 218,
+      "coverage": 0.651
+    },
+    {
+      "bank": "car-new",
+      "id": 713,
+      "original": "f1f0ef20f23b8640b217.webp",
+      "replacement": "2fb045ca69b14f15d666.webp",
+      "originalSize": [
+        462,
+        291
+      ],
+      "replacementSize": [
+        1153,
+        727
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "2fb045ca69b14f15d666.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 76,
+      "coverage": 0.504
+    },
+    {
+      "bank": "car-new",
+      "id": 714,
+      "original": "5a488c00b2f26a537b45.webp",
+      "replacement": "fee3a3c84d60026b8ffb.webp",
+      "originalSize": [
+        464,
+        306
+      ],
+      "replacementSize": [
+        1160,
+        765
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "fee3a3c84d60026b8ffb.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 9,
+      "coverage": 0.021
+    },
+    {
+      "bank": "car-new",
+      "id": 715,
+      "original": "7927db8807cb0f7707f8.webp",
+      "replacement": "71fedcfef6a66f43cad7.webp",
+      "originalSize": [
+        463,
+        324
+      ],
+      "replacementSize": [
+        1157,
+        809
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "71fedcfef6a66f43cad7.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 89,
+      "coverage": 0.47
+    },
+    {
+      "bank": "car-new",
+      "id": 716,
+      "original": "c14cf60195e0f43c7da4.webp",
+      "replacement": "3c665ee77d49c6c27b95.webp",
+      "originalSize": [
+        454,
+        341
+      ],
+      "replacementSize": [
+        788,
+        591
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "3c665ee77d49c6c27b95.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 196,
+      "coverage": 0.484
+    },
+    {
+      "bank": "car-new",
+      "id": 717,
+      "original": "5efb2d1e63b73b1af426.webp",
+      "replacement": "4cc4ff8b020cee5e3fda.webp",
+      "originalSize": [
+        470,
+        323
+      ],
+      "replacementSize": [
+        1175,
+        806
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "4cc4ff8b020cee5e3fda.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 159,
+      "coverage": 0.63
+    },
+    {
+      "bank": "car-new",
+      "id": 718,
+      "original": "5191b09bc26e170afbc1.webp",
+      "replacement": "6e3cf7ba746a156143fc.webp",
+      "originalSize": [
+        474,
+        351
+      ],
+      "replacementSize": [
+        1184,
+        874
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "6e3cf7ba746a156143fc.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 232,
+      "coverage": 0.566
+    },
+    {
+      "bank": "car-new",
+      "id": 719,
+      "original": "56dddbabfca3fbade5cd.webp",
+      "replacement": "b881ca039afe44fe3eb6.webp",
+      "originalSize": [
+        469,
+        372
+      ],
+      "replacementSize": [
+        1172,
+        928
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "b881ca039afe44fe3eb6.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 172,
+      "coverage": 0.579
+    },
+    {
+      "bank": "car-new",
+      "id": 720,
+      "original": "b27a0060564509ca4fb2.webp",
+      "replacement": "56d1da57b047f64c5523.webp",
+      "originalSize": [
+        441,
+        311
+      ],
+      "replacementSize": [
+        1102,
+        775
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "56d1da57b047f64c5523.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 194,
+      "coverage": 0.5
+    },
+    {
+      "bank": "car-new",
+      "id": 721,
+      "original": "eec4e88e4814a0aec7da.webp",
+      "replacement": "3739b80707548c051777.webp",
+      "originalSize": [
+        470,
+        328
+      ],
+      "replacementSize": [
+        916,
+        640
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "3739b80707548c051777.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 498,
+      "coverage": 0.814
+    },
+    {
+      "bank": "car-new",
+      "id": 722,
+      "original": "ebb96aa49c2bfbd58708.webp",
+      "replacement": "1f2d46fe3d98e6f2b885.webp",
+      "originalSize": [
+        457,
+        294
+      ],
+      "replacementSize": [
+        1141,
+        733
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "1f2d46fe3d98e6f2b885.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 108,
+      "coverage": 0.278
+    },
+    {
+      "bank": "car-new",
+      "id": 723,
+      "original": "049f18de34f95bdd0063.webp",
+      "replacement": "ecedf2ede8759e2884c1.webp",
+      "originalSize": [
+        482,
+        331
+      ],
+      "replacementSize": [
+        1204,
+        827
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "ecedf2ede8759e2884c1.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 164,
+      "coverage": 0.599
+    },
+    {
+      "bank": "car-new",
+      "id": 724,
+      "original": "ccc8f6c30caa3b717e02.webp",
+      "replacement": "884f112d4984d501a2f9.webp",
+      "originalSize": [
+        470,
+        319
+      ],
+      "replacementSize": [
+        1175,
+        796
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "884f112d4984d501a2f9.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 202,
+      "coverage": 0.501
+    },
+    {
+      "bank": "car-new",
+      "id": 725,
+      "original": "e6a97366523bc17fc29e.webp",
+      "replacement": "f2508217f485b5c50871.webp",
+      "originalSize": [
+        475,
+        332
+      ],
+      "replacementSize": [
+        1187,
+        829
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "f2508217f485b5c50871.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 269,
+      "coverage": 0.687
+    },
+    {
+      "bank": "car-new",
+      "id": 726,
+      "original": "8eac912a49f31474f76c.webp",
+      "replacement": "10120d7e0eb703599bed.webp",
+      "originalSize": [
+        454,
+        291
+      ],
+      "replacementSize": [
+        1135,
+        728
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "10120d7e0eb703599bed.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 61,
+      "coverage": 0.36
+    },
+    {
+      "bank": "car-new",
+      "id": 727,
+      "original": "3623f0f1f18f5d7364da.webp",
+      "replacement": "51c5ef94f78d373cc401.webp",
+      "originalSize": [
+        465,
+        286
+      ],
+      "replacementSize": [
+        1163,
+        714
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "51c5ef94f78d373cc401.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 69,
+      "coverage": 0.221
+    },
+    {
+      "bank": "car-new",
+      "id": 728,
+      "original": "4b8a7063d4b0a5b562a8.webp",
+      "replacement": "7319c359a0ebe512183f.webp",
+      "originalSize": [
+        473,
+        273
+      ],
+      "replacementSize": [
+        1181,
+        683
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "7319c359a0ebe512183f.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 19,
+      "coverage": 0.239
+    },
+    {
+      "bank": "car-new",
+      "id": 729,
+      "original": "d0139393a33245e1b590.webp",
+      "replacement": "4fbcdf8e3ef31975e9f0.webp",
+      "originalSize": [
+        479,
+        345
+      ],
+      "replacementSize": [
+        1196,
+        861
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "4fbcdf8e3ef31975e9f0.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 88,
+      "coverage": 0.279
+    },
+    {
+      "bank": "car-new",
+      "id": 730,
+      "original": "f06c506f50d853472510.webp",
+      "replacement": "0dc63bb036b56a8466ab.webp",
+      "originalSize": [
+        481,
+        313
+      ],
+      "replacementSize": [
+        1201,
+        781
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "0dc63bb036b56a8466ab.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 143,
+      "coverage": 0.575
+    },
+    {
+      "bank": "car-new",
+      "id": 731,
+      "original": "49a6f8d1976e0923b4f7.webp",
+      "replacement": "845acf2b9b6a336bfeef.webp",
+      "originalSize": [
+        456,
+        325
+      ],
+      "replacementSize": [
+        1139,
+        812
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "845acf2b9b6a336bfeef.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 51,
+      "coverage": 0.239
+    },
+    {
+      "bank": "car-new",
+      "id": 733,
+      "original": "d1887398d8150d5f7990.webp",
+      "replacement": "a8df5e41bdf37408d958.webp",
+      "originalSize": [
+        467,
+        290
+      ],
+      "replacementSize": [
+        1155,
+        717
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "5ef9a077aa479c3fac97.webp",
+      "sourceCrop": [
+        0,
+        0,
+        1155,
+        724
+      ],
+      "verification": "feature-registration",
+      "inliers": 107,
+      "coverage": 0.314
+    },
+    {
+      "bank": "car-new",
+      "id": 734,
+      "original": "d08b17e7e28035c37976.webp",
+      "replacement": "aae58c58bb3ba772857a.webp",
+      "originalSize": [
+        477,
+        304
+      ],
+      "replacementSize": [
+        1192,
+        760
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "aae58c58bb3ba772857a.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 142,
+      "coverage": 0.763
+    },
+    {
+      "bank": "car-new",
+      "id": 735,
+      "original": "7900544bce177215200d.webp",
+      "replacement": "016e835062f0022a289a.webp",
+      "originalSize": [
+        464,
+        270
+      ],
+      "replacementSize": [
+        1160,
+        676
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "016e835062f0022a289a.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 53,
+      "coverage": 0.42
+    },
+    {
+      "bank": "car-new",
+      "id": 736,
+      "original": "4f18b760b1a6eaa39603.webp",
+      "replacement": "d03e077acb6b34cc96ce.webp",
+      "originalSize": [
+        478,
+        305
+      ],
+      "replacementSize": [
+        1193,
+        760
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "d03e077acb6b34cc96ce.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 67,
+      "coverage": 0.627
+    },
+    {
+      "bank": "car-new",
+      "id": 737,
+      "original": "07ddd314a22bde77c2c6.webp",
+      "replacement": "2f7756dad349752eb87a.webp",
+      "originalSize": [
+        471,
+        317
+      ],
+      "replacementSize": [
+        1178,
+        793
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "2f7756dad349752eb87a.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 161,
+      "coverage": 0.37
+    },
+    {
+      "bank": "car-new",
+      "id": 739,
+      "original": "40506de01a1c0b156213.webp",
+      "replacement": "6cc05f43d1b96b5b8c80.webp",
+      "originalSize": [
+        470,
+        326
+      ],
+      "replacementSize": [
+        1174,
+        814
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "6cc05f43d1b96b5b8c80.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 160,
+      "coverage": 0.468
+    },
+    {
+      "bank": "car-new",
+      "id": 740,
+      "original": "4fbd6572139ed77e5461.webp",
+      "replacement": "e401fad26039bdb49baf.webp",
+      "originalSize": [
+        467,
+        280
+      ],
+      "replacementSize": [
+        1166,
+        698
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "e401fad26039bdb49baf.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 18,
+      "coverage": 0.04
+    },
+    {
+      "bank": "car-new",
+      "id": 741,
+      "original": "439b34268d1e25f4f660.webp",
+      "replacement": "6b45571dd047b9abef35.webp",
+      "originalSize": [
+        453,
+        368
+      ],
+      "replacementSize": [
+        1131,
+        919
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "6b45571dd047b9abef35.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 202,
+      "coverage": 0.44
+    },
+    {
+      "bank": "car-new",
+      "id": 742,
+      "original": "dd2ad9335f80814ab04e.webp",
+      "replacement": "cbce26324dd811d2bbd1.webp",
+      "originalSize": [
+        464,
+        295
+      ],
+      "replacementSize": [
+        1160,
+        736
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "cbce26324dd811d2bbd1.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 134,
+      "coverage": 0.595
+    },
+    {
+      "bank": "car-new",
+      "id": 743,
+      "original": "0a7e1dc7d8a40fc35a0a.webp",
+      "replacement": "ef3f2576a6169aea64d0.webp",
+      "originalSize": [
+        462,
+        319
+      ],
+      "replacementSize": [
+        1153,
+        797
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "ef3f2576a6169aea64d0.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 149,
+      "coverage": 0.372
+    },
+    {
+      "bank": "car-new",
+      "id": 744,
+      "original": "9c9e913a7c72b2bca40c.webp",
+      "replacement": "3ef427e15c129ef83fec.webp",
+      "originalSize": [
+        444,
+        293
+      ],
+      "replacementSize": [
+        1108,
+        730
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "3ef427e15c129ef83fec.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 100,
+      "coverage": 0.573
+    },
+    {
+      "bank": "car-new",
+      "id": 746,
+      "original": "e8ead0fcc0be4b62a090.webp",
+      "replacement": "08590d2864acd8dfa95b.webp",
+      "originalSize": [
+        447,
+        335
+      ],
+      "replacementSize": [
+        1118,
+        835
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "08590d2864acd8dfa95b.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 352,
+      "coverage": 0.57
+    },
+    {
+      "bank": "car-new",
+      "id": 747,
+      "original": "60e0945ab507fc128f5d.webp",
+      "replacement": "ebdff9b9d44b565b5a05.webp",
+      "originalSize": [
+        461,
+        299
+      ],
+      "replacementSize": [
+        1150,
+        746
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "35b79af94caab17d7ecd.webp",
+      "sourceCrop": [
+        0,
+        1,
+        1150,
+        740
+      ],
+      "verification": "feature-registration",
+      "inliers": 184,
+      "coverage": 0.406
+    },
+    {
+      "bank": "car-new",
+      "id": 748,
+      "original": "5edebac43124e459d282.webp",
+      "replacement": "108d3276df1fdb4e9b89.webp",
+      "originalSize": [
+        458,
+        354
+      ],
+      "replacementSize": [
+        1145,
+        885
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "108d3276df1fdb4e9b89.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 117,
+      "coverage": 0.637
+    },
+    {
+      "bank": "car-new",
+      "id": 749,
+      "original": "8b85551b15185d40fe77.webp",
+      "replacement": "332f446724f64928adf5.webp",
+      "originalSize": [
+        457,
+        296
+      ],
+      "replacementSize": [
+        1142,
+        741
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "332f446724f64928adf5.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 137,
+      "coverage": 0.583
+    },
+    {
+      "bank": "car-new",
+      "id": 750,
+      "original": "340147bba72b5d6466c1.webp",
+      "replacement": "ea15567d24a6a6ca7f1f.webp",
+      "originalSize": [
+        467,
+        346
+      ],
+      "replacementSize": [
+        1166,
+        862
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "ea15567d24a6a6ca7f1f.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 122,
+      "coverage": 0.215
+    },
+    {
+      "bank": "car-new",
+      "id": 751,
+      "original": "8f398b1d2c9ff0af465f.webp",
+      "replacement": "cc3819898d43c110378f.webp",
+      "originalSize": [
+        443,
+        354
+      ],
+      "replacementSize": [
+        1108,
+        884
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "cc3819898d43c110378f.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 427,
+      "coverage": 0.789
+    },
+    {
+      "bank": "car-new",
+      "id": 752,
+      "original": "a2f200ce1c53047f2d80.webp",
+      "replacement": "bdef7465708b4706c02f.webp",
+      "originalSize": [
+        454,
+        303
+      ],
+      "replacementSize": [
+        894,
+        596
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "bdef7465708b4706c02f.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 441,
+      "coverage": 0.519
+    },
+    {
+      "bank": "car-new",
+      "id": 754,
+      "original": "2d3539a8da5261a75b71.webp",
+      "replacement": "dba5e57a4b604a2daf6e.webp",
+      "originalSize": [
+        467,
+        327
+      ],
+      "replacementSize": [
+        1166,
+        816
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "dba5e57a4b604a2daf6e.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 273,
+      "coverage": 0.753
+    },
+    {
+      "bank": "car-new",
+      "id": 756,
+      "original": "7eb2b54f929546a0d8a9.webp",
+      "replacement": "5a20a55d93a6f3d14866.webp",
+      "originalSize": [
+        473,
+        363
+      ],
+      "replacementSize": [
+        1181,
+        907
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "5a20a55d93a6f3d14866.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 204,
+      "coverage": 0.543
+    },
+    {
+      "bank": "car-new",
+      "id": 757,
+      "original": "a2085bce76d464fe55b5.webp",
+      "replacement": "796d4090d72a6af66e75.webp",
+      "originalSize": [
+        480,
+        337
+      ],
+      "replacementSize": [
+        1199,
+        842
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "796d4090d72a6af66e75.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 129,
+      "coverage": 0.761
+    },
+    {
+      "bank": "car-new",
+      "id": 758,
+      "original": "81f429804ca43e6aeea1.webp",
+      "replacement": "f38cd977f57e7b00e486.webp",
+      "originalSize": [
+        467,
+        349
+      ],
+      "replacementSize": [
+        1166,
+        872
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "f38cd977f57e7b00e486.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 250,
+      "coverage": 0.755
+    },
+    {
+      "bank": "car-new",
+      "id": 759,
+      "original": "a15aa98eb7a31a74d16b.webp",
+      "replacement": "dae5b9c4b425f36fd459.webp",
+      "originalSize": [
+        471,
+        362
+      ],
+      "replacementSize": [
+        1178,
+        901
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "dae5b9c4b425f36fd459.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 176,
+      "coverage": 0.766
+    },
+    {
+      "bank": "car-new",
+      "id": 760,
+      "original": "b19f452a8d6aa296c632.webp",
+      "replacement": "217e5808f60788927f84.webp",
+      "originalSize": [
+        469,
+        353
+      ],
+      "replacementSize": [
+        1172,
+        882
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "217e5808f60788927f84.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 303,
+      "coverage": 0.643
+    },
+    {
+      "bank": "car-new",
+      "id": 762,
+      "original": "e6e0f0d8d75859ccbe9e.webp",
+      "replacement": "b626842c89d98835210f.webp",
+      "originalSize": [
+        464,
+        366
+      ],
+      "replacementSize": [
+        1160,
+        913
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "b626842c89d98835210f.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 157,
+      "coverage": 0.711
+    },
+    {
+      "bank": "car-new",
+      "id": 763,
+      "original": "6945d0d01b50419dba85.webp",
+      "replacement": "d670eabe3e5b7ad172cf.webp",
+      "originalSize": [
+        470,
+        332
+      ],
+      "replacementSize": [
+        1175,
+        828
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "d670eabe3e5b7ad172cf.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 179,
+      "coverage": 0.818
+    },
+    {
+      "bank": "car-new",
+      "id": 764,
+      "original": "d00cd8b9ab45f14b4022.webp",
+      "replacement": "a7fcb323869288ab647f.webp",
+      "originalSize": [
+        470,
+        347
+      ],
+      "replacementSize": [
+        1175,
+        866
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "a7fcb323869288ab647f.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 250,
+      "coverage": 0.759
+    },
+    {
+      "bank": "car-new",
+      "id": 765,
+      "original": "09cdb03c7f0efe1e8fec.webp",
+      "replacement": "ca88a04eff71410dfe0e.webp",
+      "originalSize": [
+        471,
+        362
+      ],
+      "replacementSize": [
+        1178,
+        904
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "ca88a04eff71410dfe0e.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 234,
+      "coverage": 0.693
+    },
+    {
+      "bank": "car-new",
+      "id": 768,
+      "original": "92bc2f34018591579cde.webp",
+      "replacement": "aa6c16f5ee21d97cc262.webp",
+      "originalSize": [
+        470,
+        357
+      ],
+      "replacementSize": [
+        987,
+        748
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "aa6c16f5ee21d97cc262.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 237,
+      "coverage": 0.533
+    },
+    {
+      "bank": "car-new",
+      "id": 769,
+      "original": "08ddea8a445a4481540d.webp",
+      "replacement": "4afa9c4d1366ebcb68aa.webp",
+      "originalSize": [
+        470,
+        387
+      ],
+      "replacementSize": [
+        1175,
+        966
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "4afa9c4d1366ebcb68aa.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 209,
+      "coverage": 0.446
+    },
+    {
+      "bank": "car-new",
+      "id": 770,
+      "original": "708eea0469f6cda2c305.webp",
+      "replacement": "77e0750ac83bd689f029.webp",
+      "originalSize": [
+        463,
+        325
+      ],
+      "replacementSize": [
+        1157,
+        809
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "77e0750ac83bd689f029.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 294,
+      "coverage": 0.832
+    },
+    {
+      "bank": "car-new",
+      "id": 771,
+      "original": "3e89939e2de3a0ea4545.webp",
+      "replacement": "bd5839538d0b4386cbae.webp",
+      "originalSize": [
+        463,
+        313
+      ],
+      "replacementSize": [
+        1157,
+        781
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "bd5839538d0b4386cbae.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 135,
+      "coverage": 0.678
+    },
+    {
+      "bank": "car-new",
+      "id": 772,
+      "original": "02462fb15838d1bf240d.webp",
+      "replacement": "eda67b344099ea72fdc5.webp",
+      "originalSize": [
+        479,
+        334
+      ],
+      "replacementSize": [
+        1196,
+        833
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "eda67b344099ea72fdc5.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 247,
+      "coverage": 0.705
+    },
+    {
+      "bank": "car-new",
+      "id": 773,
+      "original": "dbdba78983899513d97f.webp",
+      "replacement": "9f1fb5e64dfb81c42b50.webp",
+      "originalSize": [
+        476,
+        359
+      ],
+      "replacementSize": [
+        1190,
+        897
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "9f1fb5e64dfb81c42b50.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 241,
+      "coverage": 0.583
+    },
+    {
+      "bank": "car-new",
+      "id": 774,
+      "original": "59b0ebd0daac05d4f184.webp",
+      "replacement": "1b048a08b21f5cef84a5.webp",
+      "originalSize": [
+        481,
+        352
+      ],
+      "replacementSize": [
+        1202,
+        877
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "1b048a08b21f5cef84a5.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 148,
+      "coverage": 0.673
+    },
+    {
+      "bank": "car-new",
+      "id": 775,
+      "original": "8814f0d3eaa6d2aa4e27.webp",
+      "replacement": "e35bbf5b9c6ed01fe9a0.webp",
+      "originalSize": [
+        470,
+        398
+      ],
+      "replacementSize": [
+        1175,
+        992
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "e35bbf5b9c6ed01fe9a0.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 245,
+      "coverage": 0.544
+    },
+    {
+      "bank": "car-new",
+      "id": 776,
+      "original": "84046b42f4b91c0ee05c.webp",
+      "replacement": "c7666541120d54fa474a.webp",
+      "originalSize": [
+        462,
+        330
+      ],
+      "replacementSize": [
+        1154,
+        822
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "c7666541120d54fa474a.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 230,
+      "coverage": 0.553
+    },
+    {
+      "bank": "car-new",
+      "id": 777,
+      "original": "957e82a5da6a68db0cf7.webp",
+      "replacement": "030896d7e4565bfa3bce.webp",
+      "originalSize": [
+        479,
+        375
+      ],
+      "replacementSize": [
+        1196,
+        935
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "030896d7e4565bfa3bce.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 259,
+      "coverage": 0.578
+    },
+    {
+      "bank": "car-new",
+      "id": 778,
+      "original": "9b3324a106148c36dc95.webp",
+      "replacement": "82ac44755f4c78565797.webp",
+      "originalSize": [
+        473,
+        332
+      ],
+      "replacementSize": [
+        1181,
+        828
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "82ac44755f4c78565797.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 229,
+      "coverage": 0.692
+    },
+    {
+      "bank": "car-new",
+      "id": 779,
+      "original": "ea790074ecc9ed27c9d9.webp",
+      "replacement": "ca6f4160c6ee914b2c25.webp",
+      "originalSize": [
+        473,
+        359
+      ],
+      "replacementSize": [
+        1181,
+        895
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "ca6f4160c6ee914b2c25.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 179,
+      "coverage": 0.655
+    },
+    {
+      "bank": "car-new",
+      "id": 780,
+      "original": "ef5edfc95b6f4199f341.webp",
+      "replacement": "e0273b09bdf0d6a1b2bb.webp",
+      "originalSize": [
+        465,
+        358
+      ],
+      "replacementSize": [
+        1163,
+        892
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "e0273b09bdf0d6a1b2bb.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 191,
+      "coverage": 0.674
+    },
+    {
+      "bank": "car-new",
+      "id": 782,
+      "original": "6d5a7992d590f0feb845.webp",
+      "replacement": "0117155e769e111f1c83.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1085,
+        652
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "0117155e769e111f1c83.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 501,
+      "coverage": 0.85
+    },
+    {
+      "bank": "car-new",
+      "id": 783,
+      "original": "765d0892b117d65b3569.webp",
+      "replacement": "12f6353d79202cd4056f.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1416,
+        851
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "12f6353d79202cd4056f.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 427,
+      "coverage": 0.772
+    },
+    {
+      "bank": "car-new",
+      "id": 784,
+      "original": "7f351505dd1c3d3cb5b7.webp",
+      "replacement": "251b03b73d30ad920235.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1417,
+        851
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "251b03b73d30ad920235.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 515,
+      "coverage": 0.833
+    },
+    {
+      "bank": "car-new",
+      "id": 785,
+      "original": "9f548c1300c86d04cc33.webp",
+      "replacement": "ebe913cd50c04ef7b6be.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1417,
+        850
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "ebe913cd50c04ef7b6be.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 456,
+      "coverage": 0.852
+    },
+    {
+      "bank": "car-new",
+      "id": 786,
+      "original": "f8bdcffefb436d2692c2.webp",
+      "replacement": "4a5292128d6b46401702.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1417,
+        851
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "4a5292128d6b46401702.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 441,
+      "coverage": 0.845
+    },
+    {
+      "bank": "car-new",
+      "id": 787,
+      "original": "ebb48b6b4b3cc5b41d34.webp",
+      "replacement": "e75044f6bb744a802009.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1417,
+        850
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "e75044f6bb744a802009.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 475,
+      "coverage": 0.842
+    },
+    {
+      "bank": "car-new",
+      "id": 788,
+      "original": "ca2864638df902c229ed.webp",
+      "replacement": "d750ef080faaa1821f10.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1417,
+        851
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "d750ef080faaa1821f10.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 526,
+      "coverage": 0.845
+    },
+    {
+      "bank": "car-new",
+      "id": 789,
+      "original": "f4f38fd88e3775f70200.webp",
+      "replacement": "1f11fa644126eaba9e3e.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1078,
+        648
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "1f11fa644126eaba9e3e.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 365,
+      "coverage": 0.844
+    },
+    {
+      "bank": "car-new",
+      "id": 790,
+      "original": "2fd93355b0a5b68fcc31.webp",
+      "replacement": "1ee63ad7780a60c5db6f.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1416,
+        850
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "1ee63ad7780a60c5db6f.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 496,
+      "coverage": 0.806
+    },
+    {
+      "bank": "car-new",
+      "id": 792,
+      "original": "0e160130799fdb9c2962.webp",
+      "replacement": "7807dc1b3efb44fd5711.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1416,
+        851
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "7807dc1b3efb44fd5711.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 541,
+      "coverage": 0.88
+    },
+    {
+      "bank": "car-new",
+      "id": 793,
+      "original": "0fadc10c268594b6362e.webp",
+      "replacement": "95d102407fb60c4b7408.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1002,
+        602
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "95d102407fb60c4b7408.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 388,
+      "coverage": 0.829
+    },
+    {
+      "bank": "car-new",
+      "id": 794,
+      "original": "0d210034c0874a885a3c.webp",
+      "replacement": "f55e0a5ce5ff230d16cb.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1416,
+        851
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "f55e0a5ce5ff230d16cb.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 474,
+      "coverage": 0.811
+    },
+    {
+      "bank": "car-new",
+      "id": 795,
+      "original": "0e088077e9fc1e374980.webp",
+      "replacement": "5ca965b74b6145384846.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1416,
+        850
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "5ca965b74b6145384846.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 464,
+      "coverage": 0.864
+    },
+    {
+      "bank": "car-new",
+      "id": 796,
+      "original": "3138b1307198e265eab7.webp",
+      "replacement": "ee87218df38e387c9c05.webp",
+      "originalSize": [
+        511,
+        511
+      ],
+      "replacementSize": [
+        871,
+        871
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "e05169d6059d07f6c05f.webp",
+      "sourceCrop": [
+        283,
+        148,
+        1154,
+        1019
+      ],
+      "verification": "visual-review",
+      "inliers": 120,
+      "coverage": 0.28
+    },
+    {
+      "bank": "car-new",
+      "id": 797,
+      "original": "e1d84bae47ad5d1660e4.webp",
+      "replacement": "2f36e795ba2ef9a8eef9.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1150,
+        691
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "2f36e795ba2ef9a8eef9.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 440,
+      "coverage": 0.765
+    },
+    {
+      "bank": "car-new",
+      "id": 798,
+      "original": "05f17f24213453766392.webp",
+      "replacement": "e1305a2bf12caaea6cd4.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1130,
+        679
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "e1305a2bf12caaea6cd4.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 321,
+      "coverage": 0.772
+    },
+    {
+      "bank": "car-new",
+      "id": 800,
+      "original": "a538fb61de5d623ebf5d.webp",
+      "replacement": "820de114e77de4b2bc2e.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1416,
+        851
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "820de114e77de4b2bc2e.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 355,
+      "coverage": 0.838
+    },
+    {
+      "bank": "car-new",
+      "id": 801,
+      "original": "c1016ffd2466389bb543.webp",
+      "replacement": "b1632d7b99edbbf54819.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1416,
+        850
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "b1632d7b99edbbf54819.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 325,
+      "coverage": 0.841
+    },
+    {
+      "bank": "car-new",
+      "id": 802,
+      "original": "08762500c851d24070cc.webp",
+      "replacement": "8934f1f3ab88487b3883.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1417,
+        851
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "8934f1f3ab88487b3883.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 561,
+      "coverage": 0.857
+    },
+    {
+      "bank": "car-new",
+      "id": 803,
+      "original": "07de6f79acffebd0b89b.webp",
+      "replacement": "3d915a9a9355cc0a9cd4.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1416,
+        850
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "3d915a9a9355cc0a9cd4.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 335,
+      "coverage": 0.797
+    },
+    {
+      "bank": "car-new",
+      "id": 804,
+      "original": "bb967a59c70a96dd8ba2.webp",
+      "replacement": "155bb7a455f973273301.webp",
+      "originalSize": [
+        567,
+        340
+      ],
+      "replacementSize": [
+        1416,
+        850
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "155bb7a455f973273301.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 500,
+      "coverage": 0.785
+    },
+    {
+      "bank": "car-new",
+      "id": 805,
+      "original": "1a8c7d48efa5ad7bbd00.webp",
+      "replacement": "bebfce08a78723297cba.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1416,
+        851
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "bebfce08a78723297cba.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 502,
+      "coverage": 0.844
+    },
+    {
+      "bank": "car-new",
+      "id": 806,
+      "original": "2023f547d578305b9024.webp",
+      "replacement": "42ee7f741b0a5e1c3a63.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1416,
+        850
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "42ee7f741b0a5e1c3a63.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 545,
+      "coverage": 0.874
+    },
+    {
+      "bank": "car-new",
+      "id": 807,
+      "original": "bcb482bef9229c3855ba.webp",
+      "replacement": "532351f63e85608f3e2e.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1417,
+        851
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "532351f63e85608f3e2e.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 436,
+      "coverage": 0.813
+    },
+    {
+      "bank": "car-new",
+      "id": 808,
+      "original": "50816c1108d9173eb653.webp",
+      "replacement": "91e5f48adec6fd2ab875.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1417,
+        850
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "91e5f48adec6fd2ab875.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 405,
+      "coverage": 0.761
+    },
+    {
+      "bank": "car-new",
+      "id": 810,
+      "original": "797b9553552261a64e17.webp",
+      "replacement": "9d5e38fb3f54bebd56ec.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1417,
+        850
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "9d5e38fb3f54bebd56ec.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 525,
+      "coverage": 0.825
+    },
+    {
+      "bank": "car-new",
+      "id": 811,
+      "original": "b6a417c0ef1fc95cfeb5.webp",
+      "replacement": "e33a0a711c2c5e4253cd.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1416,
+        850
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "e33a0a711c2c5e4253cd.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 449,
+      "coverage": 0.88
+    },
+    {
+      "bank": "car-new",
+      "id": 812,
+      "original": "3a589de37d5ae0428fe0.webp",
+      "replacement": "a2a36ac8144b6bf39c3f.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1417,
+        851
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "a2a36ac8144b6bf39c3f.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 432,
+      "coverage": 0.784
+    },
+    {
+      "bank": "car-new",
+      "id": 813,
+      "original": "14fd7b6d257055736cc8.webp",
+      "replacement": "afcf7f1da659e21f4e1a.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1417,
+        851
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "afcf7f1da659e21f4e1a.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 362,
+      "coverage": 0.823
+    },
+    {
+      "bank": "car-new",
+      "id": 817,
+      "original": "1ef601000c57c89959d0.webp",
+      "replacement": "78c5b7ce8588bca26bde.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1417,
+        850
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "78c5b7ce8588bca26bde.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 409,
+      "coverage": 0.757
+    },
+    {
+      "bank": "car-new",
+      "id": 833,
+      "original": "069993d3c830046e62de.webp",
+      "replacement": "9faee7f26c9148d10446.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1417,
+        850
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "9faee7f26c9148d10446.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 359,
+      "coverage": 0.824
+    },
+    {
+      "bank": "car-new",
+      "id": 834,
+      "original": "5ca9943753530a00626b.webp",
+      "replacement": "f6ffa47125a4b825c25d.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1417,
+        851
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "f6ffa47125a4b825c25d.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 453,
+      "coverage": 0.79
+    },
+    {
+      "bank": "car-new",
+      "id": 840,
+      "original": "3d405014a577a1082a35.webp",
+      "replacement": "06cf5188368adfc07331.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1417,
+        850
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "06cf5188368adfc07331.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 397,
+      "coverage": 0.783
+    },
+    {
+      "bank": "car-new",
+      "id": 841,
+      "original": "58133175ebe7b64b9988.webp",
+      "replacement": "2737c7693441b561d2d0.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1142,
+        686
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "2737c7693441b561d2d0.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 529,
+      "coverage": 0.834
+    },
+    {
+      "bank": "car-new",
+      "id": 858,
+      "original": "47b32024750b2f6de3d9.webp",
+      "replacement": "f3925141179a692a00f0.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1417,
+        850
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "f3925141179a692a00f0.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 282,
+      "coverage": 0.869
+    },
+    {
+      "bank": "car-new",
+      "id": 860,
+      "original": "b488e5fac0ffd01a2c7b.webp",
+      "replacement": "4d44e229402ce06cf23b.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1416,
+        851
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "4d44e229402ce06cf23b.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 325,
+      "coverage": 0.735
+    },
+    {
+      "bank": "car-new",
+      "id": 863,
+      "original": "440711836658e206320d.webp",
+      "replacement": "a7e0366ca17d167e07c0.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        1416,
+        851
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "a7e0366ca17d167e07c0.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 456,
+      "coverage": 0.7
+    },
+    {
+      "bank": "car-new",
+      "id": 864,
+      "original": "4beb9f806d5a462d76ef.webp",
+      "replacement": "d34497c177171a90372d.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1259,
+        756
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "d34497c177171a90372d.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 361,
+      "coverage": 0.684
+    },
+    {
+      "bank": "car-new",
+      "id": 865,
+      "original": "5971facc88b6d8212236.webp",
+      "replacement": "944a3523a169cfc06ed5.webp",
+      "originalSize": [
+        567,
+        341
+      ],
+      "replacementSize": [
+        1416,
+        851
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "944a3523a169cfc06ed5.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 453,
+      "coverage": 0.898
+    },
+    {
+      "bank": "car-new",
+      "id": 871,
+      "original": "c2d1a7f7b89035ddbcc3.webp",
+      "replacement": "6998b1f7fcb80a925c12.webp",
+      "originalSize": [
+        398,
+        357
+      ],
+      "replacementSize": [
+        993,
+        891
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "62cb82f0db61adcb1530.webp",
+      "sourceCrop": [
+        0,
+        205,
+        993,
+        1062
+      ],
+      "verification": "feature-registration",
+      "inliers": 109,
+      "coverage": 0.533
+    },
+    {
+      "bank": "car-new",
+      "id": 883,
+      "original": "8321e82914b64a038d41.webp",
+      "replacement": "e14754bff4f8abb82f6a.webp",
+      "originalSize": [
+        459,
+        225
+      ],
+      "replacementSize": [
+        1145,
+        561
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "b9d72b2f37ecf3485410.webp",
+      "sourceCrop": [
+        54,
+        52,
+        1199,
+        617
+      ],
+      "verification": "feature-registration",
+      "inliers": 45,
+      "coverage": 0.373
+    },
+    {
+      "bank": "car-new",
+      "id": 908,
+      "original": "63f33125028018257fab.webp",
+      "replacement": "f1f9073bf1bce3c5d781.webp",
+      "originalSize": [
+        418,
+        391
+      ],
+      "replacementSize": [
+        814,
+        749
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "f1f9073bf1bce3c5d781.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 73,
+      "coverage": 0.454
+    },
+    {
+      "bank": "car-new",
+      "id": 925,
+      "original": "99d4936be97cf7d090c6.webp",
+      "replacement": "7a1fcbe8de88306dab2f.webp",
+      "originalSize": [
+        301,
+        256
+      ],
+      "replacementSize": [
+        751,
+        639
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "7a1fcbe8de88306dab2f.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 139,
+      "coverage": 0.359
+    },
+    {
+      "bank": "car-new",
+      "id": 926,
+      "original": "aad0502b03cafbd548e7.webp",
+      "replacement": "835b43889671df4f23da.webp",
+      "originalSize": [
+        256,
+        256
+      ],
+      "replacementSize": [
+        405,
+        405
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "835b43889671df4f23da.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 208,
+      "coverage": 0.672
+    },
+    {
+      "bank": "car-new",
+      "id": 933,
+      "original": "c002dd7cc3467b29afe6.webp",
+      "replacement": "21ceabd02f6bf8ffffb8.webp",
+      "originalSize": [
+        256,
+        256
+      ],
+      "replacementSize": [
+        638,
+        638
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "21ceabd02f6bf8ffffb8.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 78,
+      "coverage": 0.709
+    },
+    {
+      "bank": "car-new",
+      "id": 950,
+      "original": "84cbc5aa5714fe1bfdb2.webp",
+      "replacement": "239aca544f3053cc8533.webp",
+      "originalSize": [
+        301,
+        245
+      ],
+      "replacementSize": [
+        569,
+        462
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "239aca544f3053cc8533.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 29,
+      "coverage": 0.451
+    },
+    {
+      "bank": "car-new",
+      "id": 958,
+      "original": "781b9fbf28c92960cdba.webp",
+      "replacement": "b32a7625aba603bacf02.webp",
+      "originalSize": [
+        369,
+        348
+      ],
+      "replacementSize": [
+        748,
+        707
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "b32a7625aba603bacf02.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 145,
+      "coverage": 0.396
+    },
+    {
+      "bank": "car-new",
+      "id": 959,
+      "original": "7f96db4f6005402ffae8.webp",
+      "replacement": "c60836445fa228910af5.webp",
+      "originalSize": [
+        478,
+        280
+      ],
+      "replacementSize": [
+        905,
+        530
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "c60836445fa228910af5.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 94,
+      "coverage": 0.781
+    },
+    {
+      "bank": "car-new",
+      "id": 964,
+      "original": "54981dc6908aee919715.webp",
+      "replacement": "9ee98d7d0d22598b2ce2.webp",
+      "originalSize": [
+        256,
+        256
+      ],
+      "replacementSize": [
+        638,
+        639
+      ],
+      "sourceBank": "car-old",
+      "sourceImage": "9ee98d7d0d22598b2ce2.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 60,
+      "coverage": 0.414
+    },
+    {
+      "bank": "bike-new",
+      "id": 461,
+      "original": "d17c4c4159e4052aa875.webp",
+      "replacement": "ddce9f331c2aa2ca565e.webp",
+      "originalSize": [
+        193,
+        190
+      ],
+      "replacementSize": [
+        479,
+        473
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "ddce9f331c2aa2ca565e.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 31,
+      "coverage": 0.184
+    },
+    {
+      "bank": "bike-new",
+      "id": 473,
+      "original": "15d59e13f45a8fd50a41.webp",
+      "replacement": "21fa3dd3fc3ddd124f54.webp",
+      "originalSize": [
+        317,
+        317
+      ],
+      "replacementSize": [
+        606,
+        607
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "21fa3dd3fc3ddd124f54.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 66,
+      "coverage": 0.46
+    },
+    {
+      "bank": "bike-new",
+      "id": 475,
+      "original": "bb705b617e27254fd73e.webp",
+      "replacement": "2262159240c07e86e1bd.webp",
+      "originalSize": [
+        193,
+        190
+      ],
+      "replacementSize": [
+        479,
+        473
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "2262159240c07e86e1bd.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 83,
+      "coverage": 0.504
+    },
+    {
+      "bank": "bike-new",
+      "id": 476,
+      "original": "b4a7cbc38737e92b52d6.webp",
+      "replacement": "bd452cd0885ce03f1723.webp",
+      "originalSize": [
+        305,
+        301
+      ],
+      "replacementSize": [
+        610,
+        602
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "bd452cd0885ce03f1723.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 121,
+      "coverage": 0.549
+    },
+    {
+      "bank": "bike-new",
+      "id": 483,
+      "original": "9c767314f931dd4db5e6.webp",
+      "replacement": "e5799bcf209887b286ed.webp",
+      "originalSize": [
+        317,
+        301
+      ],
+      "replacementSize": [
+        525,
+        496
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "e5799bcf209887b286ed.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 6,
+      "coverage": 0.264
+    },
+    {
+      "bank": "bike-new",
+      "id": 663,
+      "original": "999db45a376f19ce3146.webp",
+      "replacement": "af09df29470fbfb3832d.webp",
+      "originalSize": [
+        461,
+        346
+      ],
+      "replacementSize": [
+        1151,
+        863
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "af09df29470fbfb3832d.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 140,
+      "coverage": 0.496
+    },
+    {
+      "bank": "bike-new",
+      "id": 664,
+      "original": "8f80356978ea704ba897.webp",
+      "replacement": "a24f4e57b9b57c419452.webp",
+      "originalSize": [
+        464,
+        348
+      ],
+      "replacementSize": [
+        1158,
+        869
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "a24f4e57b9b57c419452.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 198,
+      "coverage": 0.469
+    },
+    {
+      "bank": "bike-new",
+      "id": 665,
+      "original": "b9bcf319094ba2414b46.webp",
+      "replacement": "c1fb0368dfcf2878829f.webp",
+      "originalSize": [
+        462,
+        264
+      ],
+      "replacementSize": [
+        1154,
+        657
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "c1fb0368dfcf2878829f.webp",
+      "sourceCrop": null,
+      "verification": "visual-review",
+      "inliers": 92,
+      "coverage": 0.259
+    },
+    {
+      "bank": "bike-new",
+      "id": 666,
+      "original": "5bd576fad24c0f23e157.webp",
+      "replacement": "0c516cf7dbeff774a3bd.webp",
+      "originalSize": [
+        464,
+        349
+      ],
+      "replacementSize": [
+        1159,
+        870
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "0c516cf7dbeff774a3bd.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 318,
+      "coverage": 0.696
+    },
+    {
+      "bank": "bike-new",
+      "id": 667,
+      "original": "82e1c733c59aa8fa4f37.webp",
+      "replacement": "3871ce2a1ef764d9f193.webp",
+      "originalSize": [
+        457,
+        343
+      ],
+      "replacementSize": [
+        1142,
+        856
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "3871ce2a1ef764d9f193.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 164,
+      "coverage": 0.472
+    },
+    {
+      "bank": "bike-new",
+      "id": 668,
+      "original": "ee2e83a3a46c90bf19d1.webp",
+      "replacement": "58bab559f4fd119a113b.webp",
+      "originalSize": [
+        462,
+        347
+      ],
+      "replacementSize": [
+        1154,
+        866
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "58bab559f4fd119a113b.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 246,
+      "coverage": 0.655
+    },
+    {
+      "bank": "bike-new",
+      "id": 669,
+      "original": "26b6553a1f4df328f4d2.webp",
+      "replacement": "1e0a681037f79e71c4fd.webp",
+      "originalSize": [
+        455,
+        342
+      ],
+      "replacementSize": [
+        1137,
+        854
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "1e0a681037f79e71c4fd.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 312,
+      "coverage": 0.5
+    },
+    {
+      "bank": "bike-new",
+      "id": 670,
+      "original": "0444ef6fbca1de0b76c9.webp",
+      "replacement": "c9cf825bc0cfc271bd64.webp",
+      "originalSize": [
+        467,
+        350
+      ],
+      "replacementSize": [
+        1166,
+        874
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "c9cf825bc0cfc271bd64.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 27,
+      "coverage": 0.448
+    },
+    {
+      "bank": "bike-new",
+      "id": 671,
+      "original": "535518f4f7bffb16e951.webp",
+      "replacement": "9583bf777aa84f651fa6.webp",
+      "originalSize": [
+        461,
+        290
+      ],
+      "replacementSize": [
+        1151,
+        725
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "9583bf777aa84f651fa6.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 208,
+      "coverage": 0.806
+    },
+    {
+      "bank": "bike-new",
+      "id": 672,
+      "original": "7c30e7b6d0581e137da4.webp",
+      "replacement": "499daeb6651ecedbd58c.webp",
+      "originalSize": [
+        467,
+        292
+      ],
+      "replacementSize": [
+        1166,
+        727
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "499daeb6651ecedbd58c.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 225,
+      "coverage": 0.703
+    },
+    {
+      "bank": "bike-new",
+      "id": 673,
+      "original": "4fc2746db12f52afd241.webp",
+      "replacement": "513d9e5a3be33eca6fda.webp",
+      "originalSize": [
+        468,
+        284
+      ],
+      "replacementSize": [
+        1169,
+        708
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "513d9e5a3be33eca6fda.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 254,
+      "coverage": 0.79
+    },
+    {
+      "bank": "bike-new",
+      "id": 674,
+      "original": "41eb447f0aa91eda323e.webp",
+      "replacement": "052f9691c0cd165f86f4.webp",
+      "originalSize": [
+        465,
+        300
+      ],
+      "replacementSize": [
+        1162,
+        749
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "052f9691c0cd165f86f4.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 205,
+      "coverage": 0.596
+    },
+    {
+      "bank": "bike-new",
+      "id": 675,
+      "original": "9fd240ff00c40baabbbc.webp",
+      "replacement": "af7dcecab2aae0fad844.webp",
+      "originalSize": [
+        465,
+        350
+      ],
+      "replacementSize": [
+        1162,
+        872
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "af7dcecab2aae0fad844.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 86,
+      "coverage": 0.663
+    },
+    {
+      "bank": "bike-new",
+      "id": 676,
+      "original": "21c035746724a3eda30d.webp",
+      "replacement": "62b6f13a4c3f11d48ea7.webp",
+      "originalSize": [
+        461,
+        346
+      ],
+      "replacementSize": [
+        1152,
+        864
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "62b6f13a4c3f11d48ea7.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 257,
+      "coverage": 0.511
+    },
+    {
+      "bank": "bike-new",
+      "id": 677,
+      "original": "0773f3e2c1ca07a062b9.webp",
+      "replacement": "2a58178fd6c492628dd0.webp",
+      "originalSize": [
+        469,
+        352
+      ],
+      "replacementSize": [
+        1170,
+        878
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "2a58178fd6c492628dd0.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 318,
+      "coverage": 0.636
+    },
+    {
+      "bank": "bike-new",
+      "id": 678,
+      "original": "8c74bc0ca07afb46a610.webp",
+      "replacement": "dfcd961e20e647200359.webp",
+      "originalSize": [
+        464,
+        348
+      ],
+      "replacementSize": [
+        1158,
+        869
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "dfcd961e20e647200359.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 289,
+      "coverage": 0.615
+    },
+    {
+      "bank": "bike-new",
+      "id": 679,
+      "original": "fc3d4eb37bd3b029f5c8.webp",
+      "replacement": "e3b2bbf114816eda9e1e.webp",
+      "originalSize": [
+        469,
+        352
+      ],
+      "replacementSize": [
+        1172,
+        879
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "e3b2bbf114816eda9e1e.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 339,
+      "coverage": 0.625
+    },
+    {
+      "bank": "bike-new",
+      "id": 680,
+      "original": "5b9de217192627c9c436.webp",
+      "replacement": "68cabee3437d5f9c6e3f.webp",
+      "originalSize": [
+        464,
+        349
+      ],
+      "replacementSize": [
+        1160,
+        870
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "68cabee3437d5f9c6e3f.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 275,
+      "coverage": 0.403
+    },
+    {
+      "bank": "bike-new",
+      "id": 681,
+      "original": "ac6d01703f57c9a99aab.webp",
+      "replacement": "bd13d12233773d3cce73.webp",
+      "originalSize": [
+        454,
+        341
+      ],
+      "replacementSize": [
+        1134,
+        851
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "bd13d12233773d3cce73.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 167,
+      "coverage": 0.552
+    },
+    {
+      "bank": "bike-new",
+      "id": 682,
+      "original": "6dfb813d1426f2927942.webp",
+      "replacement": "a54c0857464f955b19c2.webp",
+      "originalSize": [
+        454,
+        341
+      ],
+      "replacementSize": [
+        1134,
+        850
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "a54c0857464f955b19c2.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 420,
+      "coverage": 0.814
+    },
+    {
+      "bank": "bike-new",
+      "id": 683,
+      "original": "1bd0e448c69ac0b640e0.webp",
+      "replacement": "ce240214cc6a754a9be5.webp",
+      "originalSize": [
+        454,
+        340
+      ],
+      "replacementSize": [
+        1134,
+        851
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "ce240214cc6a754a9be5.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 368,
+      "coverage": 0.684
+    },
+    {
+      "bank": "bike-new",
+      "id": 684,
+      "original": "af435ec74db38412679c.webp",
+      "replacement": "7d0a9c0e2a8353bbecc8.webp",
+      "originalSize": [
+        454,
+        341
+      ],
+      "replacementSize": [
+        1134,
+        851
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "7d0a9c0e2a8353bbecc8.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 337,
+      "coverage": 0.693
+    },
+    {
+      "bank": "bike-new",
+      "id": 685,
+      "original": "08d0455fb85c1eb3eb46.webp",
+      "replacement": "649de5a5ad8fff71a70b.webp",
+      "originalSize": [
+        478,
+        359
+      ],
+      "replacementSize": [
+        1194,
+        896
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "649de5a5ad8fff71a70b.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 331,
+      "coverage": 0.775
+    },
+    {
+      "bank": "bike-new",
+      "id": 688,
+      "original": "1dd049d7fb077d843ade.webp",
+      "replacement": "59421e7eca1630b60613.webp",
+      "originalSize": [
+        454,
+        341
+      ],
+      "replacementSize": [
+        1134,
+        850
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "59421e7eca1630b60613.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 337,
+      "coverage": 0.718
+    },
+    {
+      "bank": "bike-new",
+      "id": 689,
+      "original": "7d0edfcdc821abdaaf1f.webp",
+      "replacement": "99bef7ad55c7ca8cde45.webp",
+      "originalSize": [
+        458,
+        344
+      ],
+      "replacementSize": [
+        1144,
+        859
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "99bef7ad55c7ca8cde45.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 321,
+      "coverage": 0.734
+    },
+    {
+      "bank": "bike-new",
+      "id": 690,
+      "original": "fc50c125b6c00fd7e189.webp",
+      "replacement": "baa992a852286a031df4.webp",
+      "originalSize": [
+        467,
+        350
+      ],
+      "replacementSize": [
+        1166,
+        875
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "baa992a852286a031df4.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 178,
+      "coverage": 0.657
+    },
+    {
+      "bank": "bike-new",
+      "id": 691,
+      "original": "ea82095d5b6050c110b4.webp",
+      "replacement": "7f0cbf0508e69b493f2b.webp",
+      "originalSize": [
+        436,
+        327
+      ],
+      "replacementSize": [
+        1089,
+        817
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "7f0cbf0508e69b493f2b.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 160,
+      "coverage": 0.746
+    },
+    {
+      "bank": "bike-new",
+      "id": 692,
+      "original": "de6bff1ce4acd91feccc.webp",
+      "replacement": "836ca1651f80540a5459.webp",
+      "originalSize": [
+        466,
+        350
+      ],
+      "replacementSize": [
+        1166,
+        875
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "836ca1651f80540a5459.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 234,
+      "coverage": 0.552
+    },
+    {
+      "bank": "bike-new",
+      "id": 693,
+      "original": "9aad29eb07175df271e0.webp",
+      "replacement": "964594f61cdaee981754.webp",
+      "originalSize": [
+        469,
+        352
+      ],
+      "replacementSize": [
+        1172,
+        879
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "964594f61cdaee981754.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 239,
+      "coverage": 0.566
+    },
+    {
+      "bank": "bike-new",
+      "id": 694,
+      "original": "da57b84e70ce77c0abea.webp",
+      "replacement": "fecab32c82bbaa30b838.webp",
+      "originalSize": [
+        467,
+        350
+      ],
+      "replacementSize": [
+        1024,
+        767
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "21986ce0a8b168c06b4b.webp",
+      "sourceCrop": [
+        153,
+        340,
+        1177,
+        1107
+      ],
+      "verification": "feature-registration",
+      "inliers": 107,
+      "coverage": 0.522
+    },
+    {
+      "bank": "bike-new",
+      "id": 695,
+      "original": "4a83db7c6a18da0cf3fa.webp",
+      "replacement": "a3593e88e1742c25024c.webp",
+      "originalSize": [
+        468,
+        310
+      ],
+      "replacementSize": [
+        1167,
+        773
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "b36d3411db6ed3015ed5.webp",
+      "sourceCrop": [
+        0,
+        0,
+        1167,
+        773
+      ],
+      "verification": "visual-review",
+      "inliers": 134,
+      "coverage": 0.529
+    },
+    {
+      "bank": "bike-new",
+      "id": 696,
+      "original": "b2d4a90dfa6cdeeb6435.webp",
+      "replacement": "97e83899d560b6194e27.webp",
+      "originalSize": [
+        471,
+        353
+      ],
+      "replacementSize": [
+        1174,
+        881
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "97e83899d560b6194e27.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 123,
+      "coverage": 0.657
+    },
+    {
+      "bank": "bike-new",
+      "id": 697,
+      "original": "e79f55659129660e6979.webp",
+      "replacement": "bb6e9912068ef230307b.webp",
+      "originalSize": [
+        469,
+        352
+      ],
+      "replacementSize": [
+        1171,
+        879
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "bb6e9912068ef230307b.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 412,
+      "coverage": 0.769
+    },
+    {
+      "bank": "bike-new",
+      "id": 698,
+      "original": "41c9b7c7e69b8988b44d.webp",
+      "replacement": "4b41a9ac76c33f354635.webp",
+      "originalSize": [
+        469,
+        349
+      ],
+      "replacementSize": [
+        1170,
+        869
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "bc660dd7e640614b12a6.webp",
+      "sourceCrop": [
+        0,
+        0,
+        1170,
+        869
+      ],
+      "verification": "feature-registration",
+      "inliers": 169,
+      "coverage": 0.522
+    },
+    {
+      "bank": "bike-new",
+      "id": 699,
+      "original": "804bde51471be6848fbc.webp",
+      "replacement": "243115baa19a806299cc.webp",
+      "originalSize": [
+        467,
+        350
+      ],
+      "replacementSize": [
+        1165,
+        875
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "243115baa19a806299cc.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 148,
+      "coverage": 0.471
+    },
+    {
+      "bank": "bike-new",
+      "id": 700,
+      "original": "eb5640cef972221b3d5e.webp",
+      "replacement": "226f6ff92bc26b662cc2.webp",
+      "originalSize": [
+        468,
+        351
+      ],
+      "replacementSize": [
+        1168,
+        876
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "226f6ff92bc26b662cc2.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 255,
+      "coverage": 0.76
+    },
+    {
+      "bank": "bike-new",
+      "id": 701,
+      "original": "54e6da546b1522bb4661.webp",
+      "replacement": "9871063b517cfa7a1184.webp",
+      "originalSize": [
+        468,
+        352
+      ],
+      "replacementSize": [
+        1168,
+        877
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "9871063b517cfa7a1184.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 273,
+      "coverage": 0.601
+    },
+    {
+      "bank": "bike-new",
+      "id": 702,
+      "original": "c29e1d3950667f896c1c.webp",
+      "replacement": "9619d4db4c83079464a2.webp",
+      "originalSize": [
+        455,
+        342
+      ],
+      "replacementSize": [
+        1137,
+        853
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "9619d4db4c83079464a2.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 221,
+      "coverage": 0.502
+    },
+    {
+      "bank": "bike-new",
+      "id": 703,
+      "original": "9340c69d8bec31460699.webp",
+      "replacement": "d5faa862c7142f13abb1.webp",
+      "originalSize": [
+        482,
+        362
+      ],
+      "replacementSize": [
+        1204,
+        903
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "d5faa862c7142f13abb1.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 243,
+      "coverage": 0.595
+    },
+    {
+      "bank": "bike-new",
+      "id": 704,
+      "original": "522411fbf47a2bbf0928.webp",
+      "replacement": "5005981c5a2a8c3649c6.webp",
+      "originalSize": [
+        477,
+        359
+      ],
+      "replacementSize": [
+        1193,
+        896
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "5005981c5a2a8c3649c6.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 211,
+      "coverage": 0.451
+    },
+    {
+      "bank": "bike-new",
+      "id": 705,
+      "original": "8ccb9791abb974a546ab.webp",
+      "replacement": "931bcc5e123df5c71037.webp",
+      "originalSize": [
+        485,
+        276
+      ],
+      "replacementSize": [
+        1211,
+        687
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "931bcc5e123df5c71037.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 377,
+      "coverage": 0.773
+    },
+    {
+      "bank": "bike-new",
+      "id": 706,
+      "original": "4d216d6b2820d8731020.webp",
+      "replacement": "6114b46e6adb524e1e80.webp",
+      "originalSize": [
+        479,
+        351
+      ],
+      "replacementSize": [
+        1197,
+        877
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "6114b46e6adb524e1e80.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 474,
+      "coverage": 0.842
+    },
+    {
+      "bank": "bike-new",
+      "id": 714,
+      "original": "de73f268706a9fa380a6.webp",
+      "replacement": "b7a8e6eb4bf59fcec8a3.webp",
+      "originalSize": [
+        472,
+        285
+      ],
+      "replacementSize": [
+        1180,
+        711
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "b7a8e6eb4bf59fcec8a3.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 387,
+      "coverage": 0.828
+    },
+    {
+      "bank": "bike-new",
+      "id": 715,
+      "original": "c89a3e1deaebc7b454d3.webp",
+      "replacement": "756cabf5584d1b9a2129.webp",
+      "originalSize": [
+        542,
+        330
+      ],
+      "replacementSize": [
+        1354,
+        823
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "756cabf5584d1b9a2129.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 501,
+      "coverage": 0.791
+    },
+    {
+      "bank": "bike-new",
+      "id": 723,
+      "original": "36ec65b34ab1d90d6a89.webp",
+      "replacement": "7dc214846cab5d7f2ace.webp",
+      "originalSize": [
+        516,
+        311
+      ],
+      "replacementSize": [
+        1287,
+        775
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "7dc214846cab5d7f2ace.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 409,
+      "coverage": 0.743
+    },
+    {
+      "bank": "bike-new",
+      "id": 726,
+      "original": "2899d54dd55bd6bad824.webp",
+      "replacement": "7249719d308a9b9c4ab8.webp",
+      "originalSize": [
+        514,
+        294
+      ],
+      "replacementSize": [
+        1282,
+        733
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "7249719d308a9b9c4ab8.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 304,
+      "coverage": 0.705
+    },
+    {
+      "bank": "bike-new",
+      "id": 730,
+      "original": "964909055e3fa23a764e.webp",
+      "replacement": "656e9487b4080b51b8f8.webp",
+      "originalSize": [
+        516,
+        306
+      ],
+      "replacementSize": [
+        1288,
+        762
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "656e9487b4080b51b8f8.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 371,
+      "coverage": 0.717
+    },
+    {
+      "bank": "bike-new",
+      "id": 731,
+      "original": "4a0431ec9adf5751d766.webp",
+      "replacement": "4185ed3c4f04ceaa89f0.webp",
+      "originalSize": [
+        514,
+        308
+      ],
+      "replacementSize": [
+        1283,
+        768
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "4185ed3c4f04ceaa89f0.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 298,
+      "coverage": 0.749
+    },
+    {
+      "bank": "bike-new",
+      "id": 732,
+      "original": "f39ff990b11b083fa74a.webp",
+      "replacement": "4651257d544a6459bfab.webp",
+      "originalSize": [
+        511,
+        303
+      ],
+      "replacementSize": [
+        1274,
+        757
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "4651257d544a6459bfab.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 272,
+      "coverage": 0.795
+    },
+    {
+      "bank": "bike-new",
+      "id": 735,
+      "original": "39a0f40113df6bc76a79.webp",
+      "replacement": "541c8bd1795ea92a96ee.webp",
+      "originalSize": [
+        522,
+        317
+      ],
+      "replacementSize": [
+        1303,
+        792
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "541c8bd1795ea92a96ee.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 483,
+      "coverage": 0.761
+    },
+    {
+      "bank": "bike-new",
+      "id": 736,
+      "original": "92386df9b6435cca9e32.webp",
+      "replacement": "42bc7fcbb5ce2cf75686.webp",
+      "originalSize": [
+        513,
+        302
+      ],
+      "replacementSize": [
+        1280,
+        754
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "42bc7fcbb5ce2cf75686.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 292,
+      "coverage": 0.759
+    },
+    {
+      "bank": "bike-new",
+      "id": 738,
+      "original": "62f811a542b6c6604254.webp",
+      "replacement": "c2e5f093d13b6b8afe77.webp",
+      "originalSize": [
+        514,
+        319
+      ],
+      "replacementSize": [
+        1283,
+        793
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "c2e5f093d13b6b8afe77.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 425,
+      "coverage": 0.715
+    },
+    {
+      "bank": "bike-new",
+      "id": 739,
+      "original": "d92ebbe3cbd3f2d7cdbf.webp",
+      "replacement": "ca847b179eaf61d4e1cc.webp",
+      "originalSize": [
+        515,
+        313
+      ],
+      "replacementSize": [
+        1286,
+        782
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "ca847b179eaf61d4e1cc.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 500,
+      "coverage": 0.821
+    },
+    {
+      "bank": "bike-new",
+      "id": 740,
+      "original": "6afa39ce525c02ca913e.webp",
+      "replacement": "b4d794311d64e3c2f0cb.webp",
+      "originalSize": [
+        517,
+        344
+      ],
+      "replacementSize": [
+        1291,
+        859
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "b4d794311d64e3c2f0cb.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 355,
+      "coverage": 0.729
+    },
+    {
+      "bank": "bike-new",
+      "id": 741,
+      "original": "4ac8aa816813598cfc7a.webp",
+      "replacement": "c8d5cbc8c7b0a4504c28.webp",
+      "originalSize": [
+        511,
+        328
+      ],
+      "replacementSize": [
+        1274,
+        816
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "c8d5cbc8c7b0a4504c28.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 499,
+      "coverage": 0.757
+    },
+    {
+      "bank": "bike-new",
+      "id": 742,
+      "original": "571cdeb3071a438293fd.webp",
+      "replacement": "f09ecf77b3c3241233e8.webp",
+      "originalSize": [
+        504,
+        317
+      ],
+      "replacementSize": [
+        1259,
+        790
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "f09ecf77b3c3241233e8.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 446,
+      "coverage": 0.818
+    },
+    {
+      "bank": "bike-new",
+      "id": 743,
+      "original": "47e9e07174cdcb838b12.webp",
+      "replacement": "a8094d21edde308c9cff.webp",
+      "originalSize": [
+        517,
+        336
+      ],
+      "replacementSize": [
+        1292,
+        838
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "a8094d21edde308c9cff.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 274,
+      "coverage": 0.676
+    },
+    {
+      "bank": "bike-new",
+      "id": 746,
+      "original": "cb80416af38e6be31328.webp",
+      "replacement": "3af9bbbee3be85630dc5.webp",
+      "originalSize": [
+        505,
+        316
+      ],
+      "replacementSize": [
+        1261,
+        786
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "3af9bbbee3be85630dc5.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 319,
+      "coverage": 0.776
+    },
+    {
+      "bank": "bike-new",
+      "id": 747,
+      "original": "2408ab4c48dbaacc673e.webp",
+      "replacement": "2ef538a62e33ddf0d752.webp",
+      "originalSize": [
+        497,
+        281
+      ],
+      "replacementSize": [
+        1242,
+        701
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "2ef538a62e33ddf0d752.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 268,
+      "coverage": 0.73
+    },
+    {
+      "bank": "bike-new",
+      "id": 748,
+      "original": "12be3e8340a73f58895a.webp",
+      "replacement": "b57fe693d165cba237ad.webp",
+      "originalSize": [
+        502,
+        327
+      ],
+      "replacementSize": [
+        1254,
+        815
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "b57fe693d165cba237ad.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 395,
+      "coverage": 0.775
+    },
+    {
+      "bank": "bike-new",
+      "id": 749,
+      "original": "235d1c66372a5fbc5dab.webp",
+      "replacement": "86f77e8e740aacb78573.webp",
+      "originalSize": [
+        447,
+        274
+      ],
+      "replacementSize": [
+        1116,
+        684
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "86f77e8e740aacb78573.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 390,
+      "coverage": 0.802
+    },
+    {
+      "bank": "bike-new",
+      "id": 750,
+      "original": "ee18859fb3662a02f588.webp",
+      "replacement": "a20b715963640cf1ea79.webp",
+      "originalSize": [
+        499,
+        322
+      ],
+      "replacementSize": [
+        1245,
+        802
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "a20b715963640cf1ea79.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 299,
+      "coverage": 0.528
+    },
+    {
+      "bank": "bike-new",
+      "id": 752,
+      "original": "4ed73dc0b31095094351.webp",
+      "replacement": "84aaf7efaf0523ad0642.webp",
+      "originalSize": [
+        503,
+        325
+      ],
+      "replacementSize": [
+        1256,
+        812
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "84aaf7efaf0523ad0642.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 278,
+      "coverage": 0.722
+    },
+    {
+      "bank": "bike-new",
+      "id": 753,
+      "original": "f2723cf26bc09c72c413.webp",
+      "replacement": "a84131166b9e9f2b76be.webp",
+      "originalSize": [
+        500,
+        314
+      ],
+      "replacementSize": [
+        1250,
+        781
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "a84131166b9e9f2b76be.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 334,
+      "coverage": 0.715
+    },
+    {
+      "bank": "bike-new",
+      "id": 754,
+      "original": "2d02bd50274910f3542b.webp",
+      "replacement": "6a7c0ba161bf939f2b5c.webp",
+      "originalSize": [
+        458,
+        289
+      ],
+      "replacementSize": [
+        1143,
+        720
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "6a7c0ba161bf939f2b5c.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 355,
+      "coverage": 0.766
+    },
+    {
+      "bank": "bike-new",
+      "id": 756,
+      "original": "20d9c2ea4407f2108655.webp",
+      "replacement": "933a552c21e3f06fcec2.webp",
+      "originalSize": [
+        476,
+        267
+      ],
+      "replacementSize": [
+        1190,
+        666
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "933a552c21e3f06fcec2.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 355,
+      "coverage": 0.703
+    },
+    {
+      "bank": "bike-new",
+      "id": 757,
+      "original": "967d886f7af51eb10f76.webp",
+      "replacement": "c10b882022feccbcf8f6.webp",
+      "originalSize": [
+        548,
+        306
+      ],
+      "replacementSize": [
+        1367,
+        764
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "c10b882022feccbcf8f6.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 460,
+      "coverage": 0.748
+    },
+    {
+      "bank": "bike-new",
+      "id": 758,
+      "original": "0e2a0693c42d3cb7a45d.webp",
+      "replacement": "fe07b589217d926244e3.webp",
+      "originalSize": [
+        547,
+        328
+      ],
+      "replacementSize": [
+        1366,
+        820
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "fe07b589217d926244e3.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 377,
+      "coverage": 0.739
+    },
+    {
+      "bank": "bike-new",
+      "id": 759,
+      "original": "13a4f938d626d75319f1.webp",
+      "replacement": "814adf85c4e71477c20c.webp",
+      "originalSize": [
+        553,
+        308
+      ],
+      "replacementSize": [
+        1381,
+        767
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "814adf85c4e71477c20c.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 335,
+      "coverage": 0.69
+    },
+    {
+      "bank": "bike-new",
+      "id": 760,
+      "original": "34fea0b83ef2c4443280.webp",
+      "replacement": "86342f8b2edeadf7e74d.webp",
+      "originalSize": [
+        471,
+        268
+      ],
+      "replacementSize": [
+        1177,
+        667
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "86342f8b2edeadf7e74d.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 388,
+      "coverage": 0.771
+    },
+    {
+      "bank": "bike-new",
+      "id": 761,
+      "original": "a1567cf451e924862293.webp",
+      "replacement": "f2643844047c906e42ef.webp",
+      "originalSize": [
+        477,
+        270
+      ],
+      "replacementSize": [
+        1192,
+        673
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "f2643844047c906e42ef.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 355,
+      "coverage": 0.7
+    },
+    {
+      "bank": "bike-new",
+      "id": 762,
+      "original": "b08267bb330ee90aa7d6.webp",
+      "replacement": "87a51dd93f06103acfb1.webp",
+      "originalSize": [
+        483,
+        273
+      ],
+      "replacementSize": [
+        1206,
+        681
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "87a51dd93f06103acfb1.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 343,
+      "coverage": 0.681
+    },
+    {
+      "bank": "bike-new",
+      "id": 764,
+      "original": "f9f492619787f7b6c4bd.webp",
+      "replacement": "efe3c9e79e9fbc538ab6.webp",
+      "originalSize": [
+        534,
+        303
+      ],
+      "replacementSize": [
+        1335,
+        754
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "efe3c9e79e9fbc538ab6.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 202,
+      "coverage": 0.628
+    },
+    {
+      "bank": "bike-new",
+      "id": 765,
+      "original": "dba86cb5a610a1a5db57.webp",
+      "replacement": "743e081f2485b122e8bb.webp",
+      "originalSize": [
+        534,
+        295
+      ],
+      "replacementSize": [
+        1334,
+        736
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "743e081f2485b122e8bb.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 353,
+      "coverage": 0.691
+    },
+    {
+      "bank": "bike-new",
+      "id": 766,
+      "original": "2d599e700ef237b14bee.webp",
+      "replacement": "27f0abd4631dc497eaff.webp",
+      "originalSize": [
+        537,
+        292
+      ],
+      "replacementSize": [
+        1341,
+        729
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "27f0abd4631dc497eaff.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 428,
+      "coverage": 0.582
+    },
+    {
+      "bank": "bike-new",
+      "id": 768,
+      "original": "c4fefc839ce02e39b6e3.webp",
+      "replacement": "ab7b4310e014521744ac.webp",
+      "originalSize": [
+        535,
+        314
+      ],
+      "replacementSize": [
+        1336,
+        785
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "ab7b4310e014521744ac.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 400,
+      "coverage": 0.814
+    },
+    {
+      "bank": "bike-new",
+      "id": 770,
+      "original": "0a58acb1ce44a100cf35.webp",
+      "replacement": "51a6ead1d2ae183b4560.webp",
+      "originalSize": [
+        533,
+        301
+      ],
+      "replacementSize": [
+        1329,
+        753
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "51a6ead1d2ae183b4560.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 374,
+      "coverage": 0.791
+    },
+    {
+      "bank": "bike-new",
+      "id": 771,
+      "original": "ebd50dd53adc07ed6c35.webp",
+      "replacement": "58b087fd5ddfbb0bc718.webp",
+      "originalSize": [
+        539,
+        303
+      ],
+      "replacementSize": [
+        1346,
+        756
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "58b087fd5ddfbb0bc718.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 230,
+      "coverage": 0.739
+    },
+    {
+      "bank": "bike-new",
+      "id": 772,
+      "original": "818083748e6433794cd4.webp",
+      "replacement": "f88ea98c4f4838e7b4df.webp",
+      "originalSize": [
+        537,
+        303
+      ],
+      "replacementSize": [
+        1341,
+        756
+      ],
+      "sourceBank": "bike-old",
+      "sourceImage": "f88ea98c4f4838e7b4df.webp",
+      "sourceCrop": null,
+      "verification": "feature-registration",
+      "inliers": 295,
+      "coverage": 0.77
+    },
+    {
+      "bank": "car-new",
+      "id": 816,
+      "original": "764dd6b230b603d112bb.webp",
+      "replacement": "b6ba53d5c8cee69d93ae.webp",
+      "originalSize": [
+        568,
+        341
+      ],
+      "replacementSize": [
+        805,
+        483
+      ],
+      "sourcePDF": "ko-car-old.pdf",
+      "sourcePage": 263,
+      "sourceXref": 1346,
+      "verification": "native-pdf-image-and-visual-review"
+    },
+    {
+      "bank": "bike-new",
+      "id": 687,
+      "original": "0db7aacd1f65ed43b65b.webp",
+      "replacement": "376af2db0442c39ecedf.webp",
+      "originalSize": [
+        454,
+        341
+      ],
+      "replacementSize": [
+        648,
+        487
+      ],
+      "sourcePDF": "韩国驾照科目一-官方中文版-摩托车-2026-03-09施行.pdf",
+      "sourcePage": 143,
+      "sourceXref": 904,
+      "verification": "native-pdf-image-and-visual-review"
+    },
+    {
+      "bank": "bike-new",
+      "id": 686,
+      "original": "30a94a95e81b148c60df.webp",
+      "replacement": "5e752c841cf2d304d3de.webp",
+      "originalSize": [
+        415,
+        367
+      ],
+      "replacementSize": [
+        1600,
+        1415
+      ],
+      "sourcePDF": "官方中文版-摩托车-2026-03-09施行.pdf",
+      "sourcePage": 143,
+      "sourceXref": 903,
+      "verification": "native-pdf-image-and-visual-review"
+    }
+  ]
+}

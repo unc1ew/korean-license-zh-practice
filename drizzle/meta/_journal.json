@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1796139782018,
+      "tag": "0000_deep_microbe",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796140058724,
+      "tag": "0001_medical_prodigy",
+      "breakpoints": true
+    }
+  ]
+}
