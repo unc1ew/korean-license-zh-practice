@@ -15,8 +15,8 @@ main{max-width:1170px;margin:auto;padding:34px 26px 54px;min-height:70vh}h1,h2,h
 .official-label{margin-bottom:4px}
 .plain-body{padding:0 14px 13px}
 .plain-body .plain-stem{margin-top:8px;font-weight:650;color:var(--navy);white-space:pre-line}
-.plain-body ol{margin:8px 0 0;padding:0;list-style:none;font-size:14px;line-height:1.55}
-.plain-body li{padding:4px 0;white-space:pre-line}
+.plain-body ol{margin:12px 0 0;padding:0;list-style:none;font-size:16px;line-height:1.7}
+.plain-body li{padding:7px 0;white-space:pre-line}
 
 .exam{display:block}
 .question-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,320px);grid-template-areas:"text tools" "choices tools" "choices navigator";grid-template-rows:auto auto 1fr;column-gap:26px;align-items:start}

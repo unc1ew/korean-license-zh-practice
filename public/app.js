@@ -284,7 +284,7 @@ function hintPanel(bank,q){
 }
 function plainPanel(bank,q){
  const [stem,choices,note]=window.LICENSE_PLAIN?.[bank]?.[q.id-1]||[q.stem,q.choices,q.note];
- return `<div class="plain-body"><p class="muted">辅助理解 · 选项编号对应官方原文</p>
+ return `<div class="plain-body"><p class="muted">白话理解 · 选项顺序与官方原文一致</p>
  <p class="plain-stem">${escape(stem)}</p>${note?`<p class="note">${escape(note)}</p>`:''}<ol>${choices.map((choice,i)=>`<li><span>${marks[i]}</span> ${escape(choice)}</li>`).join('')}</ol></div>`;
 }
 function questionTools(bank,q,review){
