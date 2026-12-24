@@ -1055,11 +1055,7 @@ root.addEventListener('click',event=>{
     if(practiceComplete(item))break;
     review.answers[practiceKey(item)]=toggle(practiceAnswer(item),id,q.key.length);
     if(practiceComplete(item)){
-     if(pickedRight(q,practiceAnswer(item))&&review.at<review.list.length-1){
-      review.at++;persist();render();root.querySelector('.stem').focus({preventScroll:true});
-     }else{
-      persist();render(false);root.querySelector('#practice-feedback-title').focus({preventScroll:true});
-     }
+     persist();render(false);root.querySelector('#practice-feedback-title').focus({preventScroll:true});
     }else{
      persist();refreshPressed(practiceAnswer(item));
      root.querySelector('.navigator .muted').textContent=review.list.filter(practiceComplete).length+'/'+review.list.length+' 已完成';
