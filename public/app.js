@@ -731,7 +731,12 @@ function practice(){
  const {list,at}=review, item=list[at], q=get(item.bank,item.id);
  const completed=list.filter(practiceComplete).length, answered=practiceComplete(item);
  const navigator=`<aside class="navigator"><div class="section-head"><h2>答题卡</h2><span class="muted">${completed}/${list.length} 已完成</span></div>
- <div class="grid">${list.map((entry,i)=>`<button class="${i===at?'active ':''}${practiceComplete(entry)?'done':''}" data-action="practice-jump" data-id="${i}" aria-label="第 ${i+1} 题">${i+1}</button>`).join('')}</div></aside>`;
+ <p class="answer-card-legend"><span class="pass">✓ 答对</span><span class="fail">× 答错</span><span>空白为未答完整</span></p>
+ <div class="grid">${list.map((entry,i)=>{
+  const complete=practiceComplete(entry), correct=complete&&pickedRight(get(entry.bank,entry.id),practiceAnswer(entry));
+  const state=complete?(correct?'答对':'答错'):'未答完整';
+  return `<button class="${i===at?'active ':''}${complete?(correct?'answer-correct':'answer-wrong'):''}" data-action="practice-jump" data-id="${i}" aria-label="第 ${i+1} 题，${state}">${i+1}${complete?`<span class="answer-status" aria-hidden="true">${correct?'✓':'×'}</span>`:''}</button>`;
+ }).join('')}</div></aside>`;
  const controls=`<div class="nav-foot"><button data-action="practice-jump" data-id="${at-1}" ${at===0?'disabled':''}>上一题</button>
  ${at<list.length-1?`<button data-action="practice-jump" data-id="${at+1}">下一题</button>`:''}
  <button class="primary" data-action="practice-submit">交卷并统计对错</button></div>`;
@@ -1050,7 +1055,11 @@ root.addEventListener('click',event=>{
     if(practiceComplete(item))break;
     review.answers[practiceKey(item)]=toggle(practiceAnswer(item),id,q.key.length);
     if(practiceComplete(item)){
-     persist();render(false);root.querySelector('#practice-feedback-title').focus({preventScroll:true});
+     if(pickedRight(q,practiceAnswer(item))&&review.at<review.list.length-1){
+      review.at++;persist();render();root.querySelector('.stem').focus({preventScroll:true});
+     }else{
+      persist();render(false);root.querySelector('#practice-feedback-title').focus({preventScroll:true});
+     }
     }else{
      persist();refreshPressed(practiceAnswer(item));
      root.querySelector('.navigator .muted').textContent=review.list.filter(practiceComplete).length+'/'+review.list.length+' 已完成';

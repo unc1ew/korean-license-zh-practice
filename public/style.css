@@ -216,3 +216,9 @@ main{max-width:1170px;margin:auto;padding:34px 26px 54px;min-height:70vh}h1,h2,h
 .practice-feedback>.section-head{align-items:center;flex-wrap:wrap;gap:10px}
 .practice-feedback h2{margin:0;font-size:20px}
 .practice-feedback>p{margin-top:10px;line-height:1.7}
+
+.answer-card-legend{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:9px;font-size:13px;color:var(--muted)}
+.grid .answer-correct,.grid .answer-wrong{flex-direction:column;gap:0}
+.grid .answer-correct{background:#edf8f2;border-color:#6bb199;color:#13664c}
+.grid .answer-wrong{background:#fff1ed;border-color:#d9998f;color:#a53222}
+.answer-status{font-size:12px;line-height:1;font-weight:800}
