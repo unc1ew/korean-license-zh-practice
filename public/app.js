@@ -686,32 +686,35 @@ function choiceContrast(q,n){
  }
  return correct;
 }
-function detail(){
- const d=selectedDetail&&(selectedDetail.item||(selectedDetail.marked?data.marked:data.wrong)[selectedDetail.key]);
- if(!d)return mistakes();
- const q=get(d.bank,d.id);
+function answerExplanation(bank,q,answer){
  const mismatch=q.whyConflict;
- const detailedExplanation=carOldReviewExplanations[q.id]&&matchesOriginalCarQuestion(d.bank,q)?carOldReviewExplanations[q.id]:'';
+ const detailedExplanation=carOldReviewExplanations[q.id]&&matchesOriginalCarQuestion(bank,q)?carOldReviewExplanations[q.id]:'';
  const explanation=q.whyZh||q.whyKo||'该题的公团韩文题库未提供可匹配的解析。请对照本题图像或视频与官方选项核对。';
  const body=detailedExplanation||explanation;
  const highlights=detailedExplanation?carOldReviewHighlights[q.id]:matchingExplanationPhrases(body,q.key.map(n=>q.choices[n-1]));
  const explanationSource=q.studyNote?'根据官方答案整理的中文说明':q.whyZh?'公团韩文解析 · 中文机器翻译':q.whyKo?'公团韩文原解析':'';
+ return ` <div class="callout answer-explanation"><h3>为什么选 ${label(q.key)}</h3>
+ ${mismatch?'<p class="muted">本题中韩题库选项编号有差异。评分依据中文版答案。</p>':''}
+ <div class="explanation-text">${explanationParagraphs(body,highlights)}</div>
+ ${reviewChoiceFeedback(bank,q,answer)}
+ <details class="explanation-reference"><summary>题库参考与出处</summary>
+ ${explanationSource?`<p class="muted">${explanationSource}</p>`:''}
+ ${detailedExplanation?`<div class="explanation-text">${explanationParagraphs(explanation)}</div>`:''}
+ ${q.whyZh&&q.whyKo?`<details><summary>查看韩文原解析</summary><p lang="ko">${escape(q.whyKo)}</p></details>`:''}
+ ${detailedExplanation&&q.id===956?'<p><a class="source" target="_blank" rel="noopener" href="https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1015172813">查看道路基础编号规则</a></p>':''}
+ <p><a class="source" target="_blank" rel="noopener" href="${source}/subExamBoard/selectSubExamBoardKor.do?bbscttSn=${officialKor[bank]}&menuCd=MN-PO-1151">查看公团韩文题库</a></p></details></div>`;
+}
+function detail(){
+ const d=selectedDetail&&(selectedDetail.item||(selectedDetail.marked?data.marked:data.wrong)[selectedDetail.key]);
+ if(!d)return mistakes();
+ const q=get(d.bank,d.id);
  const backLabel=selectedDetail.back.startsWith('results')?'返回成绩分析':selectedDetail.back==='practice-results'?'返回重练结果':selectedDetail.back.startsWith('mistakes/')?'返回本次错题本':'返回错题本';
  const backButton=`<button class="button" data-action="detail-back">← ${backLabel}</button>`;
  const nextButton=`<div class="detail-next"><button class="primary" data-action="detail-next" ${selectedDetail.index>=selectedDetail.list.length-1?'disabled':''}>下一题 →</button></div>`;
  return `<div class="section-head"><h1>错题解析</h1>${backButton}</div>
  <section class="card"><div class="q-head"><span>${selectedDetail.marked?'已标记题目':d.ok?'答对':'错题记录'}</span>${selectedDetail.marked?'<button data-action="remove-mark">取消标记</button>':d.ok?'':`<span class="tag">${d.count>=2?'反复错 · ':''}累计错 ${d.count} 次</span>`}</div>${question(d.bank,q,d.answer,true,'','',nextButton)}
  <div class="callout ${d.count>=2?'repeat':''}"><h3>${selectedDetail.marked||pickedRight(q,d.answer)?'本次作答':'你错在哪里'}</h3><p>你的选项 ${label(d.answer)} ｜ 官方答案 ${label(q.key)}</p></div>
- <div class="callout answer-explanation"><h3>为什么选 ${label(q.key)}</h3>
- ${mismatch?'<p class="muted">本题中韩题库选项编号有差异。评分依据中文版答案。</p>':''}
- <div class="explanation-text">${explanationParagraphs(body,highlights)}</div>
- ${reviewChoiceFeedback(d.bank,q,d.answer)}
- <details class="explanation-reference"><summary>题库参考与出处</summary>
- ${explanationSource?`<p class="muted">${explanationSource}</p>`:''}
- ${detailedExplanation?`<div class="explanation-text">${explanationParagraphs(explanation)}</div>`:''}
- ${q.whyZh&&q.whyKo?`<details><summary>查看韩文原解析</summary><p lang="ko">${escape(q.whyKo)}</p></details>`:''}
- ${detailedExplanation&&q.id===956?'<p><a class="source" target="_blank" rel="noopener" href="https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1015172813">查看道路基础编号规则</a></p>':''}
- <p><a class="source" target="_blank" rel="noopener" href="${source}/subExamBoard/selectSubExamBoardKor.do?bbscttSn=${officialKor[d.bank]}&menuCd=MN-PO-1151">查看公团韩文题库</a></p></details></div>
+ ${answerExplanation(d.bank,q,d.answer)}
  ${reviewMemory(d.bank,q)}<div class="actions detail-actions">${backButton}<button class="primary" data-action="review-one" data-bank="${d.bank}" data-id="${d.id}">重练这道题</button></div></section>`;
 }
 function practiceKey(item){return wrongKey(item.bank,item.id);}
@@ -726,15 +729,20 @@ function startPractice(list,origin='mistakes'){
 function practice(){
  if(!review)return '<section class="card"><h1>错题重练</h1><p>从错题本选择要练习的题目。</p><div class="actions"><a href="#mistakes" class="button primary">返回错题本</a></div></section>';
  const {list,at}=review, item=list[at], q=get(item.bank,item.id);
- const completed=list.filter(practiceComplete).length;
+ const completed=list.filter(practiceComplete).length, answered=practiceComplete(item);
  const navigator=`<aside class="navigator"><div class="section-head"><h2>答题卡</h2><span class="muted">${completed}/${list.length} 已完成</span></div>
  <div class="grid">${list.map((entry,i)=>`<button class="${i===at?'active ':''}${practiceComplete(entry)?'done':''}" data-action="practice-jump" data-id="${i}" aria-label="第 ${i+1} 题">${i+1}</button>`).join('')}</div></aside>`;
  const controls=`<div class="nav-foot"><button data-action="practice-jump" data-id="${at-1}" ${at===0?'disabled':''}>上一题</button>
  ${at<list.length-1?`<button data-action="practice-jump" data-id="${at+1}">下一题</button>`:''}
  <button class="primary" data-action="practice-submit">交卷并统计对错</button></div>`;
  const numbers=review.origin==='numbers';
+ const feedback=answered?`<section class="practice-feedback" aria-labelledby="practice-feedback-title">
+ <div class="section-head"><h2 id="practice-feedback-title" tabindex="-1" class="${pickedRight(q,practiceAnswer(item))?'pass':'fail'}">${pickedRight(q,practiceAnswer(item))?'答对了':'答错了'}</h2>
+ ${at<list.length-1?`<button class="primary" data-action="practice-jump" data-id="${at+1}">下一题</button>`:'<button class="primary" data-action="practice-submit">完成本轮并查看统计</button>'}</div>
+ <p>你的选项 ${label(practiceAnswer(item))} ｜ 官方答案 ${label(q.key)}</p>
+ ${answerExplanation(item.bank,q,practiceAnswer(item))}</section>`:'';
  return `<div class="section-head"><h1>${numbers?'数字题专项练习':'错题重练'}</h1><a href="#${escape(review.origin||'mistakes')}" class="button">${numbers?'返回数字专项':'返回错题本'}</a></div><section class="card">
- ${question(item.bank,q,practiceAnswer(item),false,navigator,`本轮 ${at+1}/${list.length} · 选 ${q.key.length} 项`,'',controls)}</section>`;
+ ${question(item.bank,q,practiceAnswer(item),answered,navigator,`本轮 ${at+1}/${list.length} · 选 ${q.key.length} 项`,feedback,controls)}</section>`;
 }
 function finishPractice(){
  if(!review)return;
@@ -1039,9 +1047,10 @@ root.addEventListener('click',event=>{
     root.querySelector('.exam-unfinished').innerHTML=examUnfinishedNotice(a,unfinished);
    }else if(page==='practice'&&review){
     const item=review.list[review.at], q=get(item.bank,item.id);
+    if(practiceComplete(item))break;
     review.answers[practiceKey(item)]=toggle(practiceAnswer(item),id,q.key.length);
-    if(practiceComplete(item)&&review.at<review.list.length-1){
-     review.at++;persist();render();root.querySelector('.stem').focus({preventScroll:true});
+    if(practiceComplete(item)){
+     persist();render(false);root.querySelector('#practice-feedback-title').focus({preventScroll:true});
     }else{
      persist();refreshPressed(practiceAnswer(item));
      root.querySelector('.navigator .muted').textContent=review.list.filter(practiceComplete).length+'/'+review.list.length+' 已完成';
