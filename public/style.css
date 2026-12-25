@@ -222,3 +222,8 @@ main{max-width:1170px;margin:auto;padding:34px 26px 54px;min-height:70vh}h1,h2,h
 .grid .answer-correct{background:#edf8f2;border-color:#6bb199;color:#13664c}
 .grid .answer-wrong{background:#fff1ed;border-color:#d9998f;color:#a53222}
 .answer-status{font-size:12px;line-height:1;font-weight:800}
+
+.repeat-review-summary{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:0 0 18px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.repeat-review-summary h2{font-size:18px;margin:0;color:var(--red)}
+.repeat-review-summary p{margin:6px 0 0;color:var(--muted);font-size:14px;line-height:1.6}
+.mistake-badges .review-wrong-badge{color:#a53222;background:#fff1ed;border-color:#d9998f}

@@ -24,6 +24,13 @@ const officialKor={'car-old':1921,'car-new':1955,'bike-old':1922,'bike-new':1956
 const read=()=>{try{return JSON.parse(localStorage.getItem(storageKey))||{};}catch{return {};}};
 const saved=read();
 let data={prefs:saved.prefs||{license:'two',edition:'auto'},attempt:saved.attempt||null,wrong:saved.wrong||{},marked:saved.marked||{},viewed:saved.viewed||{},review:saved.review||null,reviewReport:saved.reviewReport||null,report:saved.report||null,history:saved.history||[]};
+function restoreReviewOutcomes(state){
+ for(const row of state.reviewReport||[]){
+  const entry=state.wrong[row.bank+':'+row.id];
+  if(entry&&typeof row.ok==='boolean'&&entry.lastReviewOk==null)entry.lastReviewOk=row.ok;
+ }
+}
+restoreReviewOutcomes(data);
 const lastReviewCorrect=new Set((data.reviewReport||[]).filter(row=>row.ok).map(row=>row.bank+':'+row.id));
 for(const [key,entry] of Object.entries(data.wrong)){
  if(entry.reviewCorrect==null){
@@ -334,7 +341,7 @@ function finish(expired=false){
  for(const row of rows){
   const k=wrongKey(a.bank,row.id), existing=data.wrong[k];
   if(a.flags[row.id])data.marked[k]={bank:a.bank,id:row.id,answer:row.answer,count:0};
-  if(!row.ok)data.wrong[k]={bank:a.bank,id:row.id,answer:row.answer,count:(existing?.count||0)+1,reviewCorrect:existing?.reviewCorrect||0,mastered:false};
+  if(!row.ok)data.wrong[k]={...existing,bank:a.bank,id:row.id,answer:row.answer,count:(existing?.count||0)+1,reviewCorrect:existing?.reviewCorrect||0,mastered:false};
  }
  const earned=rows.reduce((n,row)=>row.ok?n+row.points:n,0);
  const score=!a.weighted&&a.mode&&a.mode!=='random'?Math.round(100*earned/rows.length):earned;
@@ -355,7 +362,7 @@ function wrongButton(item){
  const progress=item.mastered?'<b class="tag mastered-badge">已掌握</b>'
   :item.reviewCorrect?'<b class="tag mastered-badge">重练答对 '+item.reviewCorrect+' 次</b>':'';
  return `<button class="wrong mistake-row ${item.count>=2?'repeat ':''}${viewed?'viewed':''}" data-action="detail" data-bank="${item.bank}" data-id="${item.id}">
- <span class="mistake-meta"><strong>第 ${item.id} 题${questionVersionBadge(item.bank,q)}</strong><small class="muted">${editionLabel(item.bank)} · ${topic(item.bank,q)}</small><span class="mistake-badges">${item.count>=2?`<b class="tag repeat-badge">反复错 ${item.count} 次</b>`:''}${viewed?'<b class="tag viewed-badge">✓ 已浏览</b>':''}${item.ok?`<b class="tag mastered-badge">${item.reviewCorrect!==undefined?'本轮答对':'答对'}</b>`:''}${progress}</span></span>
+ <span class="mistake-meta"><strong>第 ${item.id} 题${questionVersionBadge(item.bank,q)}</strong><small class="muted">${editionLabel(item.bank)} · ${topic(item.bank,q)}</small><span class="mistake-badges">${item.lastReviewOk===false&&!item.mastered?'<b class="tag review-wrong-badge">重练仍错</b>':''}${item.count>=2?`<b class="tag repeat-badge">反复错 ${item.count} 次</b>`:''}${viewed?'<b class="tag viewed-badge">✓ 已浏览</b>':''}${item.ok?`<b class="tag mastered-badge">${item.reviewCorrect!==undefined?'本轮答对':'答对'}</b>`:''}${progress}</span></span>
  <span class="mistake-stem">${escape(q.stem.replace(/\s+/g,' '))}</span><span class="mistake-arrow" aria-hidden="true">›</span></button>`;
 }
 const historyDate=new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Seoul',dateStyle:'medium',timeStyle:'short'});
@@ -404,10 +411,10 @@ function results(){
 }
 let filter='pending';
 let review=data.review;
-const mistakeFilters={pending:'待重练',repeat:'只看反复错题',all:'全部错题记录',mastered:'已掌握',marked:'已标记题目'};
+const mistakeFilters={reviewWrong:'重练仍错',pending:'待重练',repeat:'只看反复错题',all:'全部错题记录',mastered:'已掌握',marked:'已标记题目'};
 function reviewItems(group=filter){
  const items=Object.values(group==='marked'?data.marked:data.wrong);
- return items.filter(x=>group==='marked'||group==='all'||(group==='mastered'?x.mastered:!x.mastered&&(group!=='repeat'||x.count>=2)))
+ return items.filter(x=>group==='marked'||group==='all'||(group==='reviewWrong'?!x.mastered&&x.lastReviewOk===false:group==='mastered'?x.mastered:!x.mastered&&(group!=='repeat'||x.count>=2)))
   .sort((a,b)=>b.count-a.count||a.id-b.id);
 }
 function examMistakes(route){
@@ -422,9 +429,11 @@ function examMistakes(route){
 function mistakes(){
  const route=location.hash.slice(1);
  if(route.startsWith('mistakes/'))return examMistakes(route);
- const everything=Object.values(data.wrong), list=reviewItems();
+ const everything=Object.values(data.wrong), list=reviewItems(), reviewWrong=reviewItems('reviewWrong');
  return `<div class="section-head"><div><h1>错题本</h1><p>${everything.length} 题历史错题 · ${everything.filter(x=>!x.mastered).length} 题待重练 · ${everything.filter(x=>x.mastered).length} 题已掌握 · ${Object.keys(data.marked).length} 题已标记</p></div></div>
- <section class="card"><div class="section-head review-controls"><label>查看<select id="filter">${Object.entries(mistakeFilters).map(([key,label])=>`<option value="${key}" ${filter===key?'selected':''}>${label}</option>`).join('')}</select></label>
+ <section class="card"><div class="repeat-review-summary"><div><h2>重练仍错 · <strong>${reviewWrong.length}</strong> 题</h2><p>最近一次重练仍答错的题，下次答对后移出此分类，历史错题继续保留。</p></div>
+ <button class="primary" data-action="review-start" data-scope="reviewWrong" ${reviewWrong.length?'':'disabled'}>只练这些题</button></div>
+ <div class="section-head review-controls"><label>查看<select id="filter">${Object.entries(mistakeFilters).map(([key,label])=>`<option value="${key}" ${filter===key?'selected':''}>${label}</option>`).join('')}</select></label>
  ${review?'<a class="button" href="#practice">继续本轮重练</a>':''}${data.reviewReport?'<a class="button" href="#practice-results">上次重练结果</a>':''}${list.length?`<div class="actions"><button data-action="review-start">按列表顺序重练</button><button class="primary" data-action="review-start" data-order="random">随机顺序重练</button></div>`:''}</div>
  ${everything.length?`<div class="breakdown"><button type="button" data-action="review-start" data-scope="all">全部错题再练一次 · ${everything.length} 题</button></div>`:''}
  <div class="wrong-list">${list.map(wrongButton).join('')||`<p>${filter==='marked'?'暂无已标记题目。模拟考中标记的题目会在交卷后显示。':'这个列表暂时没有错题。'}</p>`}</div></section>`;
@@ -761,12 +770,13 @@ function finishPractice(){
   const answer=practiceAnswer(item), q=get(item.bank,item.id);
   const ok=pickedRight(q,answer), key=practiceKey(item), entry=data.wrong[key];
   if(ok&&entry){
+   entry.lastReviewOk=true;
    entry.reviewCorrect++;
    entry.mastered=entry.reviewCorrect>=requiredReviewCorrect;
   }
-  if(!ok)data.wrong[key]={bank:item.bank,id:item.id,answer,count:(entry?.count||0)+1,reviewCorrect:entry?.reviewCorrect||0,mastered:false};
+  if(!ok)data.wrong[key]={...entry,bank:item.bank,id:item.id,answer,lastReviewOk:false,count:(entry?.count||0)+1,reviewCorrect:entry?.reviewCorrect||0,mastered:false};
   const progress=data.wrong[key];
-  return {...item,answer,ok,count:progress?.count||0,reviewCorrect:progress?.reviewCorrect||0,mastered:!!progress?.mastered};
+  return {...item,answer,ok,lastReviewOk:ok,count:progress?.count||0,reviewCorrect:progress?.reviewCorrect||0,mastered:!!progress?.mastered};
  });
  data.reviewReport=rows;
  data.review=review=null;
@@ -782,7 +792,7 @@ function practiceResults(){
   return items.length?`<div class="breakdown"><span>${numberTopics[group].title}</span><span>${right}/${items.length} 答对</span></div>`:'';
  }).join(''):'';
  return `<section class="card"><h1>${numbers?'数字专项结果':'本轮重练结果'}</h1><p>${rows.length} 题 · 答对 ${rows.length-wrong.length} 题 · 答错 ${wrong.length} 题${rows.length?' · 正确率 '+Math.round((rows.length-wrong.length)*100/rows.length)+'%':''}</p>
- <div class="actions">${numbers?'<a href="#numbers" class="button primary">返回数字专项</a>':''}<a href="#mistakes" class="button ${numbers?'':'primary'}">返回错题本</a></div>${groups}
+ <div class="actions">${wrong.length?`<button class="primary" data-action="practice-wrong-start">只练本轮仍错 · ${wrong.length} 题</button>`:''}${numbers?'<a href="#numbers" class="button primary">返回数字专项</a>':''}<a href="#mistakes" class="button ${numbers?'':'primary'}">返回错题本</a></div>${groups}
  <div class="wrong-list">${wrong.map(wrongButton).join('')||(rows.length?'<p>本轮全部答对。</p>':'<p>暂无重练结果。</p>')}</div>
  ${correct.length?`<details class="history-correct" open><summary>本轮答对的 ${correct.length} 题</summary><div class="wrong-list">${correct.map(wrongButton).join('')}</div></details>`:''}</section>`;
 }
@@ -1123,6 +1133,11 @@ root.addEventListener('click',event=>{
    startPractice(button.dataset.order==='random'?shuffle(items):items,route);
    break;
   }
+  case 'practice-wrong-start':{
+   const rows=data.reviewReport||[];
+   startPractice(rows.filter(row=>!row.ok),rows.some(row=>row.numberGroup)?'numbers':'mistakes');
+   break;
+  }
   case 'practice-jump':
    if(review&&id>=0&&id<review.list.length){review.at=id;persist();render();}
    break;
@@ -1239,6 +1254,7 @@ window.LicenseApp={
   const busy=['#exam','#practice'].includes(location.hash);
   if(busy){state.attempt=data.attempt;state.review=data.review;state.prefs=data.prefs;}
   if(JSON.stringify(data)===JSON.stringify(state))return;
+  restoreReviewOutcomes(state);
   data=state;review=data.review;
   localStorage.setItem(storageKey,JSON.stringify(data));
   if(!busy){selectedDetail=null;render(false);}
