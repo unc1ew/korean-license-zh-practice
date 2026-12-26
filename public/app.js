@@ -241,7 +241,7 @@ function media(bank,q){
 function optionList(q,answer,review=false){
  return '<div class="opts">'+q.choices.map((text,i)=>{
   const n=i+1, selected=answer.includes(n);
-  const inner=`<span>${marks[i]}</span><span>${escape(text)}</span>`;
+  const inner=`<span>${marks[i]}</span><span>${escape(displayChoice(text))}</span>`;
   return review?`<div class="opt button static ${q.key.includes(n)?'good':selected?'bad':''}">${inner}</div>`:`<button class="opt" data-action="option" data-id="${n}" aria-pressed="${selected}">${inner}</button>`;
  }).join('')+'</div>';
 }
@@ -292,7 +292,7 @@ function hintPanel(bank,q){
 function plainPanel(bank,q){
  const [stem,choices,note]=window.LICENSE_PLAIN?.[bank]?.[q.id-1]||[q.stem,q.choices,q.note];
  return `<div class="plain-body"><p class="muted">白话理解 · 选项顺序与官方原文一致</p>
- <p class="plain-stem">${escape(stem)}</p>${note?`<p class="note">${escape(note)}</p>`:''}<ol>${choices.map((choice,i)=>`<li><span>${marks[i]}</span> ${escape(choice)}</li>`).join('')}</ol></div>`;
+ <p class="plain-stem">${escape(stem)}</p>${note?`<p class="note">${escape(note)}</p>`:''}<ol>${choices.map((choice,i)=>`<li><span>${marks[i]}</span> ${escape(displayChoice(choice))}</li>`).join('')}</ol></div>`;
 }
 function questionTools(bank,q,review){
  const tools=[
@@ -629,7 +629,7 @@ function reviewMemory(bank,q){
  return `<section class="callout review-memory"><h3>举一反三</h3><div class="memory-example">
  <p class="muted">官方第 ${related.id} 题${questionVersionBadge(bank,related)} · 选 ${related.key.length} 项</p>
  <p>${escape(related.stem)}</p>${related.note?`<p>${escape(related.note)}</p>`:''}
- <ul>${related.choices.map((choice,index)=>`<li>${marks[index]} ${escape(choice)}</li>`).join('')}</ul>
+ <ul>${related.choices.map((choice,index)=>`<li>${marks[index]} ${escape(displayChoice(choice))}</li>`).join('')}</ul>
  <details><summary>查看官方答案</summary><p><strong>${label(related.key)}</strong></p>
  ${explanationParagraphs(related.whyZh||related.whyKo||'')}</details></div></section>`;
 }
@@ -673,7 +673,7 @@ function reviewChoiceFeedback(bank,q,answer){
  const missed=q.key.filter(n=>!answer.includes(n));
  const reasons=carWrongChoiceReasons[q.id]&&matchesOriginalCarQuestion(bank,q)?carWrongChoiceReasons[q.id]:null;
  return `<section class="choice-feedback"><h4>${wrong.length?'我的选项为什么错了':'这题还漏选了什么'}</h4>
- ${wrong.length?`<ul>${wrong.map(n=>`<li><div class="feedback-selection"><span class="feedback-selection-label">你误选</span><strong>${marks[n-1]} ${escape(q.choices[n-1])}</strong></div><p class="feedback-reason">${escape(reasons?.[n]||choiceContrast(q,n))}</p></li>`).join('')}</ul>`:''}
+ ${wrong.length?`<ul>${wrong.map(n=>`<li><div class="feedback-selection"><span class="feedback-selection-label">不该选，你却选了</span><strong>${marks[n-1]} ${escape(displayChoice(q.choices[n-1]))}</strong></div><p class="feedback-reason">${escape(reasons?.[n]||choiceContrast(q,n))}</p></li>`).join('')}</ul>`:''}
  ${q.key.length>1&&missed.length?`<p>${wrong.length?'另外还要选':'你已选的选项符合题意，还需要选'} <strong>${label(missed)}</strong>。</p>`:''}
  ${q.key.length>1&&missed.some(n=>reasons?.[n])?`<ul>${missed.filter(n=>reasons[n]).map(n=>`<li><strong>${marks[n-1]}</strong> ${escape(reasons[n])}</li>`).join('')}</ul>`:''}
  </section>`;
@@ -697,13 +697,16 @@ function choiceContrast(q,n){
  return correct;
 }
 const reviewGuideIndex=new Map((window.LICENSE_REVIEW_GUIDES||[]).map(guide=>[JSON.stringify(guide.match),guide]));
+function displayChoice(text){
+ return text.replace(/([。！？])\s*\n\s*A\s*\n\s*B\s*\n\s*C\s*\n\s*D\s*$/u,'$1');
+}
 function reviewGuide(bank,q){
  const clean=text=>(text||'').replace(/\s+/g,'');
  const match=[clean(q.stem),q.choices.map(clean),q.key,clean(q.note),q.image||'',String(q.video??'')];
  return reviewGuideIndex.get(JSON.stringify(match));
 }
 function explanationAnswerSummary(q){
- return `<div class="explanation-answer"><span class="explanation-answer-label">正确答案</span><div>${q.key.map(n=>`<p><span class="explanation-answer-number">${marks[n-1]}</span><strong>${escape(q.choices[n-1])}</strong></p>`).join('')}</div></div>`;
+ return `<div class="explanation-answer"><span class="explanation-answer-label">正确答案</span><div>${q.key.map(n=>`<p><span class="explanation-answer-number">${marks[n-1]}</span><strong>${escape(displayChoice(q.choices[n-1]))}</strong></p>`).join('')}</div></div>`;
 }
 function guidedAnswerExplanation(bank,q,answer,guide){
  const format=text=>explanationParagraphs(text,guide.highlights,false);
@@ -717,10 +720,10 @@ function guidedAnswerExplanation(bank,q,answer,guide){
  ${q.choices.map((choice,index)=>{
   const n=index+1,expected=q.key.includes(n),selected=answer.includes(n);
   const missed=answer.length&&expected&&!selected,wrong=selected&&!expected;
-  const badge=wrong?'你误选':missed?'你漏选':selected?'你选对了':'';
+  const status=wrong?'不该选，你却选了':missed?'该选，但你没有选':selected?'该选，你已选对':answer.length?'不该选，你也没选':expected?'本题应选此项':'本题不选此项';
   return `<article class="review-option ${expected?'expected':''} ${wrong?'mis-picked':''}" data-review-option="${n}">
-  <h5><span class="review-option-number">${marks[index]}</span><span>${escape(choice)}</span></h5>
-  <div class="review-option-tags"><span>${expected?'本题应选':'本题不选'}</span>${badge?`<strong class="${wrong||missed?'fail':'pass'}">${badge}</strong>`:''}</div>
+  <h5><span class="review-option-number">${marks[index]}</span><span>${escape(displayChoice(choice))}</span></h5>
+  <div class="review-option-tags"><strong class="${wrong||missed?'fail':answer.length?'pass':''}">${status}</strong></div>
   <div class="explanation-text">${format(guide.reasons[index])}</div></article>`;
  }).join('')}</div></section>
  <section class="review-short-memory"><h4>一句速记</h4><p>${escape(guide.memory)}</p></section>
@@ -861,7 +864,7 @@ function studyPage(){
  <dl class="study-notes"><div><dt>常见考点</dt><dd>${focus}</dd></div><div><dt>容易错在哪</dt><dd>${pitfall}</dd></div><div><dt>怎么快速记</dt><dd>${memory}</dd></div></dl>
  ${active?`<div class="study-example" id="study-example"><div class="section-head"><h3>官方第 ${active.id} 题${questionVersionBadge(bank,active)}</h3><button type="button" data-action="study-close">收起题目</button></div>
  <p class="stem">${escape(active.stem)}</p>${media(bank,active)}${active.note?`<p class="note">${escape(active.note)}</p>`:''}
- <ol>${active.choices.map((choice,i)=>`<li>${marks[i]} ${escape(choice)}</li>`).join('')}</ol><details class="callout"><summary>看官方答案与解析</summary><p>官方答案 ${label(active.key)}</p><p>${escape(active.whyZh||active.whyKo||'')}</p></details></div>`:''}
+ <ol>${active.choices.map((choice,i)=>`<li>${marks[i]} ${escape(displayChoice(choice))}</li>`).join('')}</ol><details class="callout"><summary>看官方答案与解析</summary><p>官方答案 ${label(active.key)}</p><p>${escape(active.whyZh||active.whyKo||'')}</p></details></div>`:''}
  <div class="section-head study-list-head"><h3>官方题目 · ${rows.length} 题</h3><span class="muted">${study.offset+1}–${Math.min(study.offset+studyBatch,rows.length)}</span></div>
  <div class="wrong-list">${rows.slice(study.offset,study.offset+studyBatch).map(q=>`<button class="wrong" data-action="study-open" data-id="${q.id}"><span>第 ${q.id} 题${questionVersionBadge(bank,q)} · ${escape(q.stem.replace(/\s+/g,' '))}</span></button>`).join('')}</div>
  <div class="actions"><button data-action="study-page" data-id="-1" ${study.offset===0?'disabled':''}>上一页</button><button data-action="study-page" data-id="1" ${study.offset+studyBatch>=rows.length?'disabled':''}>下一页</button></div></section>

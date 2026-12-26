@@ -39,15 +39,15 @@ test('high occupancy explanation highlights actual occupants, rejects trucks, an
  assert(html.includes('题目在问什么'));assert(html.includes('举个例子'));assert(html.includes('逐项解释'));assert(html.includes('一句速记'));
  assert(html.includes('实际乘坐至少3人'));assert(html.includes('货车不在本题列举的允许车型'));
  const options=html.split('<article').slice(1);
- assert(options[0].includes('你漏选'));assert(options[1].includes('你误选'));assert(options[2].includes('你选对了'));
+ assert(options[0].includes('该选，但你没有选'));assert(options[1].includes('不该选，你却选了'));assert(options[2].includes('该选，你已选对'));
  assert(html.includes('<details class="explanation-reference">'));assert(html.includes('<mark>'));
 });
 test('negative questions label what should be selected without calling wrong statements correct',()=>{
  const q=banks['car-old'][587],html=sandbox.answerExplanation('car-old',q,[1,4]);
  const options=html.split('<article').slice(1);
- assert(options[0].includes('本题不选'));assert(options[0].includes('你误选'));assert(options[0].includes('慢行、避让行人'));
- assert(options[2].includes('本题应选'));assert(options[2].includes('你漏选'));
- assert(options[3].includes('本题应选'));assert(options[3].includes('你选对了'));
+ assert(options[0].includes('不该选')); assert(options[0].includes('不该选，你却选了'));assert(options[0].includes('慢行、避让行人'));
+ assert(options[2].includes('该选')); assert(options[2].includes('该选，但你没有选'));
+ assert(options[3].includes('该选')); assert(options[3].includes('该选，你已选对'));
  assert(!html.includes('本题应选「'));
 });
 test('translation notes distinguish reaction and braking distances and keep unsafe red-light turns false',()=>{
@@ -59,7 +59,7 @@ test('translation notes distinguish reaction and braking distances and keep unsa
 test('guide text is escaped and cannot inject HTML',()=>{
  const q=banks['car-new'][225],guide=sandbox.reviewGuide('car-new',q);
  const html=sandbox.guidedAnswerExplanation('car-new',q,[],{...guide,ask:'<img src=x onerror=bad()>',reasons:guide.reasons.map(()=>'<script>bad()</script>')});
- assert(!html.includes('<img src=x'));assert(!html.includes('<script>'));assert(html.includes('&lt;img'));assert(!html.includes('你漏选'));
+ assert(!html.includes('<img src=x'));assert(!html.includes('<script>'));assert(html.includes('&lt;img'));assert(!html.includes('该选，但你没有选'));
 });
 test('unfinished practice does not display detailed answers; completed answers do',()=>{
  sandbox.review={list:[{bank:'car-new',id:226}],at:0,answers:{},origin:'mistakes'};
@@ -75,10 +75,10 @@ test('unfinished practice does not display detailed answers; completed answers d
 test('license cancellation review explains each mistaken option and distinguishes procedural conditions',()=>{
  const q=banks['car-new'][1102],html=sandbox.answerExplanation('car-new',q,[3,4]);
  assert.equal((html.match(/data-review-option=/g)||[]).length,4);
- for(const n of [1,2])assert(html.split('data-review-option="'+n+'"')[1].split('</article>')[0].includes('你漏选'));
+ for(const n of [1,2])assert(html.split('data-review-option="'+n+'"')[1].split('</article>')[0].includes('该选，但你没有选'));
  for(const n of [3,4]){
   const card=html.split('data-review-option="'+n+'"')[1].split('</article>')[0];
-  assert(card.includes('你误选'));assert(card.includes('羁押'));assert(card.includes('刑事立案'));
+  assert(card.includes('不该选，你却选了'));assert(card.includes('羁押'));assert(card.includes('刑事立案'));
  }
  assert(html.includes('和路边停车无关'));assert(html.includes('flSeq=161811905'));
  assert(!html.includes('本题应选「'));
@@ -112,4 +112,14 @@ test('review keeps the green official answer panel without repeated answer headi
  sandbox.review={list:[{bank:'car-new',id:1103}],at:0,answers:{'car-new:1103':[3,4]},origin:'mistakes'};
  assert(!sandbox.practice().includes('你的选项'));
  assert(sandbox.practice().includes('class="explanation-answer"'));
+});
+
+test('display cleanup removes misplaced image captions while keeping original question data',()=>{
+ const q=banks['car-new'][870],original=q.choices[3];
+ assert(/A\s+B\s+C\s+D\s*$/.test(original));
+ assert.equal(sandbox.displayChoice(original),'D标志应设置在公共停车场入口前50米至200米的道路右侧。');
+ const html=sandbox.answerExplanation('car-new',q,[1]);
+ assert(!html.includes('右侧。\n'));assert.equal(q.choices[3],original);
+ assert.equal(sandbox.displayChoice('A、B、C、D都是备选图案。'),'A、B、C、D都是备选图案。');
+ assert.deepEqual(Array.from(q.key),[4]);
 });
