@@ -1,0 +1,73 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {test} from 'node:test';
+import vm from 'node:vm';
+const read=path=>readFileSync(new URL('../'+path,import.meta.url),'utf8');
+const app=read('public/app.js');
+const section=(start,end)=>app.slice(app.indexOf(start),app.indexOf(end,app.indexOf(start)));
+const sandbox=vm.createContext({window:{},source:'https://www.safedriving.or.kr',officialKor:{'car-new':1955,'car-old':1921},
+ escape:s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),
+ label:xs=>xs.map(n=>'①②③④⑤⑥'[n-1]).join('、'),marks:'①②③④⑤⑥',
+ pickedRight:(q,a)=>a.length===q.key.length&&q.key.every(n=>a.includes(n))});
+for(const bank of ['car-old','car-new','bike-old','bike-new'])vm.runInContext(read('public/'+bank+'.js'),sandbox);
+vm.runInContext(read('public/review-guides.js'),sandbox);
+vm.runInContext(read('public/plain.js'),sandbox);
+const banks=sandbox.window.LICENSE_BANKS,guides=sandbox.window.LICENSE_REVIEW_GUIDES;
+sandbox.get=(bank,id)=>banks[bank][id-1];
+vm.runInContext(section('function explanationParagraphs(', '\nconst carReviewMemory=')+
+ section('const reviewGuideIndex=', '\nfunction answerExplanation(')+
+ section('function answerExplanation(', '\nfunction detail('),sandbox);
+
+test('every authored guide has an explanation for each original option and matches its source',()=>{
+ assert.equal(guides.length,34);
+ for(const guide of guides){
+  const [bank,id]=guide.reference.split(':'),q=banks[bank][Number(id)-1];
+  assert.equal(sandbox.reviewGuide(bank,q),guide,guide.reference);
+  assert.equal(guide.reasons.length,q.choices.length);
+  assert(guide.reasons.every(reason=>typeof reason==='string'&&reason.length>12));
+  assert(guide.ask&&guide.rule&&guide.memory);
+ }
+});
+test('guide sharing requires matching content, answers and images rather than a reused number',()=>{
+ const q=banks['car-new'][225];assert(sandbox.reviewGuide('car-new',q));
+ for(const changed of [{...q,stem:q.stem+'其他情况'},{...q,choices:[...q.choices.slice(1),q.choices[0]]},{...q,key:[2,3]},{...q,image:'different-image.webp'}])assert.equal(sandbox.reviewGuide('car-new',changed),undefined);
+ const old=banks['car-old'][225];
+ if(JSON.stringify(old.choices)===JSON.stringify(q.choices)&&old.stem===q.stem)assert(sandbox.reviewGuide('car-old',old));
+});
+test('high occupancy explanation highlights actual occupants, rejects trucks, and marks each mistake',()=>{
+ const q=banks['car-new'][225],html=sandbox.answerExplanation('car-new',q,[2,3]);
+ assert(html.includes('题目在问什么'));assert(html.includes('举个例子'));assert(html.includes('逐项解释'));assert(html.includes('一句速记'));
+ assert(html.includes('实际乘坐至少3人'));assert(html.includes('货车不在本题列举的允许车型'));
+ const options=html.split('<article').slice(1);
+ assert(options[0].includes('你漏选'));assert(options[1].includes('你误选'));assert(options[2].includes('你选对了'));
+ assert(html.includes('<details class="explanation-reference">'));assert(html.includes('<mark>'));
+});
+test('negative questions label what should be selected without calling wrong statements correct',()=>{
+ const q=banks['car-old'][587],html=sandbox.answerExplanation('car-old',q,[1,4]);
+ const options=html.split('<article').slice(1);
+ assert(options[0].includes('本题不选'));assert(options[0].includes('你误选'));assert(options[0].includes('慢行、避让行人'));
+ assert(options[2].includes('本题应选'));assert(options[2].includes('你漏选'));
+ assert(options[3].includes('本题应选'));assert(options[3].includes('你选对了'));
+ assert(!html.includes('本题应选「'));
+});
+test('translation notes distinguish reaction and braking distances and keep unsafe red-light turns false',()=>{
+ const reaction=sandbox.answerExplanation('car-old',banks['car-old'][428],[1,2]);
+ assert(reaction.includes('制动距离'));assert(reaction.includes('不是指整辆车向前翻倒'));
+ const turn=sandbox.answerExplanation('car-new',banks['car-new'][1045],[1]);
+ assert(turn.includes('不允许你在红灯时这样左转'));
+});
+test('guide text is escaped and cannot inject HTML',()=>{
+ const q=banks['car-new'][225],guide=sandbox.reviewGuide('car-new',q);
+ const html=sandbox.guidedAnswerExplanation('car-new',q,[],{...guide,ask:'<img src=x onerror=bad()>',reasons:guide.reasons.map(()=>'<script>bad()</script>')});
+ assert(!html.includes('<img src=x'));assert(!html.includes('<script>'));assert(html.includes('&lt;img'));assert(!html.includes('你漏选'));
+});
+test('unfinished practice does not display detailed answers; completed answers do',()=>{
+ sandbox.review={list:[{bank:'car-new',id:226}],at:0,answers:{},origin:'mistakes'};
+ sandbox.wrongKey=(bank,id)=>bank+':'+id;
+ sandbox.question=(bank,q,answer,review,navigator,meta,feedback)=>feedback;
+ sandbox.data={wrong:{}};
+ vm.runInContext(section('function practiceKey(', '\nfunction finishPractice('),sandbox);
+ assert(!sandbox.practice().includes('逐项解释'));
+ sandbox.review.answers['car-new:226']=[1];assert(!sandbox.practice().includes('逐项解释'));
+ sandbox.review.answers['car-new:226']=[2,3];assert(sandbox.practice().includes('逐项解释'));
+});

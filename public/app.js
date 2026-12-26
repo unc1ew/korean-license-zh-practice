@@ -617,6 +617,7 @@ function matchesOriginalCarQuestion(bank,q){
  return bank.startsWith('car')&&base?.stem===q.stem&&base.choices.join('\n')===q.choices.join('\n')&&base.key.join()===q.key.join();
 }
 function reviewMemory(bank,q){
+ if(reviewGuide(bank,q))return '';
  const example=carReviewMemory[q.id]&&matchesOriginalCarQuestion(bank,q)?carReviewMemory[q.id]:null;
  if(example){
   const [tip,prompt,answer]=example;
@@ -695,7 +696,41 @@ function choiceContrast(q,n){
  }
  return correct;
 }
+const reviewGuideIndex=new Map((window.LICENSE_REVIEW_GUIDES||[]).map(guide=>[JSON.stringify(guide.match),guide]));
+function reviewGuide(bank,q){
+ const clean=text=>(text||'').replace(/\s+/g,'');
+ const match=[clean(q.stem),q.choices.map(clean),q.key,clean(q.note),q.image||'',String(q.video??'')];
+ return reviewGuideIndex.get(JSON.stringify(match));
+}
+function guidedAnswerExplanation(bank,q,answer,guide){
+ const format=text=>explanationParagraphs(text,guide.highlights);
+ const plain=window.LICENSE_PLAIN?.[bank]?.[q.id-1];
+ return `<section class="callout answer-explanation detailed-review"><h3>为什么选 ${label(q.key)}</h3>
+ <section class="review-explain-section"><h4>题目在问什么</h4><p>${escape(guide.ask)}</p></section>
+ ${guide.terms.length?`<dl class="review-terms">${guide.terms.map(([term,meaning])=>`<dt>${escape(term)}</dt><dd>${escape(meaning)}</dd>`).join('')}</dl>`:''}
+ <section class="review-explain-section"><h4>先记住这个判断依据</h4><div class="explanation-text">${format(guide.rule)}</div></section>
+ ${guide.example?`<section class="review-example"><h4>举个例子</h4><div class="explanation-text">${format(guide.example)}</div></section>`:''}
+ ${guide.note?`<section class="review-translation"><h4>容易误解的地方</h4><div class="explanation-text">${format(guide.note)}</div></section>`:''}
+ <section class="review-explain-section"><h4>逐项解释</h4><div class="review-option-list">
+ ${q.choices.map((choice,index)=>{
+  const n=index+1,expected=q.key.includes(n),selected=answer.includes(n);
+  const missed=answer.length&&expected&&!selected,wrong=selected&&!expected;
+  const badge=wrong?'你误选':missed?'你漏选':selected?'你选对了':'';
+  return `<article class="review-option ${expected?'expected':''} ${wrong?'mis-picked':''}" data-review-option="${n}">
+  <h5><span class="review-option-number">${marks[index]}</span><span>${escape(plain?.[1]?.[index]||choice)}</span></h5>
+  <div class="review-option-tags"><span>${expected?'本题应选':'本题不选'}</span>${badge?`<strong class="${wrong||missed?'fail':'pass'}">${badge}</strong>`:''}</div>
+  <div class="explanation-text">${format(guide.reasons[index])}</div></article>`;
+ }).join('')}</div></section>
+ <section class="review-short-memory"><h4>一句速记</h4><p>${escape(guide.memory)}</p></section>
+ <details class="explanation-reference"><summary>查看官方参考与原解析</summary>
+ <div class="explanation-text">${explanationParagraphs(q.whyZh||q.whyKo||'本题官方解析未提供详细说明。')}</div>
+ ${q.whyZh&&q.whyKo?`<details><summary>查看韩文原解析</summary><p lang="ko">${escape(q.whyKo)}</p></details>`:''}
+ <p><a class="source" target="_blank" rel="noopener" href="${source}/subExamBoard/selectSubExamBoardKor.do?bbscttSn=${officialKor[bank]}&menuCd=MN-PO-1151">查看公团韩文题库</a></p>
+ </details></section>`;
+}
 function answerExplanation(bank,q,answer){
+ const guide=reviewGuide(bank,q);
+ if(guide)return guidedAnswerExplanation(bank,q,answer,guide);
  const mismatch=q.whyConflict;
  const detailedExplanation=carOldReviewExplanations[q.id]&&matchesOriginalCarQuestion(bank,q)?carOldReviewExplanations[q.id]:'';
  const explanation=q.whyZh||q.whyKo||'该题的公团韩文题库未提供可匹配的解析。请对照本题图像或视频与官方选项核对。';
@@ -703,6 +738,8 @@ function answerExplanation(bank,q,answer){
  const highlights=detailedExplanation?carOldReviewHighlights[q.id]:matchingExplanationPhrases(body,q.key.map(n=>q.choices[n-1]));
  const explanationSource=q.studyNote?'根据官方答案整理的中文说明':q.whyZh?'公团韩文解析 · 中文机器翻译':q.whyKo?'公团韩文原解析':'';
  return ` <div class="callout answer-explanation"><h3>为什么选 ${label(q.key)}</h3>
+ <section class="review-explain-section"><h4>题目在问什么</h4><p class="review-plain-question">${escape(window.LICENSE_PLAIN?.[bank]?.[q.id-1]?.[0]||q.stem)}</p></section>
+ <h4 class="review-basis-title">判断依据</h4>
  ${mismatch?'<p class="muted">本题中韩题库选项编号有差异。评分依据中文版答案。</p>':''}
  <div class="explanation-text">${explanationParagraphs(body,highlights)}</div>
  ${reviewChoiceFeedback(bank,q,answer)}
