@@ -19,7 +19,7 @@ vm.runInContext(section('function explanationParagraphs(', '\nconst carReviewMem
  section('function answerExplanation(', '\nfunction detail('),sandbox);
 
 test('every authored guide has an explanation for each original option and matches its source',()=>{
- assert.equal(guides.length,34);
+ assert(guides.length>=299);
  for(const guide of guides){
   const [bank,id]=guide.reference.split(':'),q=banks[bank][Number(id)-1];
   assert.equal(sandbox.reviewGuide(bank,q),guide,guide.reference);
@@ -70,4 +70,36 @@ test('unfinished practice does not display detailed answers; completed answers d
  assert(!sandbox.practice().includes('逐项解释'));
  sandbox.review.answers['car-new:226']=[1];assert(!sandbox.practice().includes('逐项解释'));
  sandbox.review.answers['car-new:226']=[2,3];assert(sandbox.practice().includes('逐项解释'));
+});
+
+test('license cancellation review explains each mistaken option and distinguishes procedural conditions',()=>{
+ const q=banks['car-new'][1102],html=sandbox.answerExplanation('car-new',q,[3,4]);
+ assert.equal((html.match(/data-review-option=/g)||[]).length,4);
+ for(const n of [1,2])assert(html.split('data-review-option="'+n+'"')[1].split('</article>')[0].includes('你漏选'));
+ for(const n of [3,4]){
+  const card=html.split('data-review-option="'+n+'"')[1].split('</article>')[0];
+  assert(card.includes('你误选'));assert(card.includes('羁押'));assert(card.includes('刑事立案'));
+ }
+ assert(html.includes('和路边停车无关'));assert(html.includes('flSeq=161811905'));
+ assert(!html.includes('本题应选「'));
+});
+test('contradictory official wording is disclosed without changing the official grading key',()=>{
+ const q=banks['car-new'][765],html=sandbox.answerExplanation('car-new',q,[1,2]).replace(/<[^>]*>/g,'');
+ assert.deepEqual(Array.from(q.key),[3,5]);
+ assert(html.includes('存在矛盾'));assert(html.includes('不能把③⑤当成正确的现实规则'));
+ assert(html.includes('法定标准及例外'));assert(html.includes('毁坏、清除'));
+});
+test('new explanations keep original option wording and explain the numeric calculation',()=>{
+ const q=banks['car-old'][326],guide=sandbox.reviewGuide('car-old',q),html=sandbox.answerExplanation('car-old',q,[1]);
+ assert(guide);assert(html.replace(/<[^>]*>/g,'').includes('15乘2等于30分'));
+ for(const choice of q.choices)assert(html.includes(sandbox.escape(choice)));
+ const speeding=sandbox.answerExplanation('car-old',banks['car-old'][672],[3]);
+ assert(speeding.includes('145减80'));assert(speeding.includes('145减100'));
+});
+
+test('inline option references in authored notes remain readable sentences',()=>{
+ const html=sandbox.answerExplanation('car-new',banks['car-new'][1102],[3,4]);
+ const note=html.split('<section class="review-translation">')[1].split('</section>')[0];
+ assert(!note.includes('option-explanation'));
+ assert(note.replace(/<[^>]*>/g,'').includes('原解析“③、④为停车理由”是错译'));
 });

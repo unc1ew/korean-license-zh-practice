@@ -541,11 +541,11 @@ function matchingExplanationPhrases(text,choices){
  }
  return [...phrases];
 }
-function explanationParagraphs(text,highlights=[]){
+function explanationParagraphs(text,highlights=[],splitOptions=true){
  const phrases=[...highlights].sort((a,b)=>b.length-a.length);
  const pattern=phrases.length?new RegExp(phrases.map(phrase=>phrase.replace(/[.*+?^\${}()|[\]\\]/g,'\\$&')).join('|'),'gu'):null;
  const paragraphs=[];
- const separated=text.replace(/(?<![选项])([①-⑩](?:[ \t]*[、,／/][ \t]*[①-⑩])*)(?=[ \t]*(?:[：:.)）]|[\p{L}\p{N}]))/gu,'\n\n$1');
+ const separated=splitOptions?text.replace(/(?<![选项])([①-⑩](?:[ \t]*[、,／/][ \t]*[①-⑩])*)(?=[ \t]*(?:[：:.)）]|[\p{L}\p{N}]))/gu,'\n\n$1'):text;
  for(const block of separated.split(/\n\s*\n/)){
   let paragraph='';
   const sentences=block.trim().match(/[^。！？]+[。！？]*[”’」』）]?|[。！？]+/g)||[];
@@ -559,7 +559,7 @@ function explanationParagraphs(text,highlights=[]){
   if(paragraph)paragraphs.push(paragraph);
  }
  return paragraphs.map(paragraph=>{
-  const tag=/^[①-⑩]/u.test(paragraph)?'<p class="option-explanation">':'<p>';
+  const tag=splitOptions&&/^[①-⑩]/u.test(paragraph)?'<p class="option-explanation">':'<p>';
   if(!pattern)return `${tag}${escape(paragraph)}</p>`;
   let content='',offset=0;
   for(const match of paragraph.matchAll(pattern)){
@@ -707,8 +707,7 @@ function explanationAnswerSummary(q){
  <div class="explanation-answer"><span class="explanation-answer-label">正确答案</span><div>${q.key.map(n=>`<p><span class="explanation-answer-number">${marks[n-1]}</span><strong>${escape(q.choices[n-1])}</strong></p>`).join('')}</div></div>`;
 }
 function guidedAnswerExplanation(bank,q,answer,guide){
- const format=text=>explanationParagraphs(text,guide.highlights);
- const plain=window.LICENSE_PLAIN?.[bank]?.[q.id-1];
+ const format=text=>explanationParagraphs(text,guide.highlights,false);
  return `<section class="callout answer-explanation detailed-review">${explanationAnswerSummary(q)}
  <section class="review-explain-section"><h4>题目在问什么</h4><p>${escape(guide.ask)}</p></section>
  ${guide.terms.length?`<dl class="review-terms">${guide.terms.map(([term,meaning])=>`<dt>${escape(term)}</dt><dd>${escape(meaning)}</dd>`).join('')}</dl>`:''}
@@ -721,12 +720,13 @@ function guidedAnswerExplanation(bank,q,answer,guide){
   const missed=answer.length&&expected&&!selected,wrong=selected&&!expected;
   const badge=wrong?'你误选':missed?'你漏选':selected?'你选对了':'';
   return `<article class="review-option ${expected?'expected':''} ${wrong?'mis-picked':''}" data-review-option="${n}">
-  <h5><span class="review-option-number">${marks[index]}</span><span>${escape(plain?.[1]?.[index]||choice)}</span></h5>
+  <h5><span class="review-option-number">${marks[index]}</span><span>${escape(choice)}</span></h5>
   <div class="review-option-tags"><span>${expected?'本题应选':'本题不选'}</span>${badge?`<strong class="${wrong||missed?'fail':'pass'}">${badge}</strong>`:''}</div>
   <div class="explanation-text">${format(guide.reasons[index])}</div></article>`;
  }).join('')}</div></section>
  <section class="review-short-memory"><h4>一句速记</h4><p>${escape(guide.memory)}</p></section>
  <details class="explanation-reference"><summary>查看官方参考与原解析</summary>
+ ${(guide.sources||[]).map(([title,url])=>`<p><a class="source" target="_blank" rel="noopener" href="${escape(url)}">${escape(title)}</a></p>`).join('')}
  <div class="explanation-text">${explanationParagraphs(q.whyZh||q.whyKo||'本题官方解析未提供详细说明。')}</div>
  ${q.whyZh&&q.whyKo?`<details><summary>查看韩文原解析</summary><p lang="ko">${escape(q.whyKo)}</p></details>`:''}
  <p><a class="source" target="_blank" rel="noopener" href="${source}/subExamBoard/selectSubExamBoardKor.do?bbscttSn=${officialKor[bank]}&menuCd=MN-PO-1151">查看公团韩文题库</a></p>
