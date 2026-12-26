@@ -702,13 +702,9 @@ function reviewGuide(bank,q){
  const match=[clean(q.stem),q.choices.map(clean),q.key,clean(q.note),q.image||'',String(q.video??'')];
  return reviewGuideIndex.get(JSON.stringify(match));
 }
-function explanationAnswerSummary(q){
- return `<div class="explanation-heading"><h3>为什么选 ${label(q.key)}</h3></div>
- <div class="explanation-answer"><span class="explanation-answer-label">正确答案</span><div>${q.key.map(n=>`<p><span class="explanation-answer-number">${marks[n-1]}</span><strong>${escape(q.choices[n-1])}</strong></p>`).join('')}</div></div>`;
-}
 function guidedAnswerExplanation(bank,q,answer,guide){
  const format=text=>explanationParagraphs(text,guide.highlights,false);
- return `<section class="callout answer-explanation detailed-review">${explanationAnswerSummary(q)}
+ return `<section class="callout answer-explanation detailed-review"><div class="explanation-heading"><h3>答案解析</h3></div>
  <section class="review-explain-section"><h4>题目在问什么</h4><p>${escape(guide.ask)}</p></section>
  ${guide.terms.length?`<dl class="review-terms">${guide.terms.map(([term,meaning])=>`<dt>${escape(term)}</dt><dd>${escape(meaning)}</dd>`).join('')}</dl>`:''}
  <section class="review-explain-section"><h4>先记住这个判断依据</h4><div class="explanation-text">${format(guide.rule)}</div></section>
@@ -741,7 +737,7 @@ function answerExplanation(bank,q,answer){
  const body=detailedExplanation||explanation;
  const highlights=detailedExplanation?carOldReviewHighlights[q.id]:matchingExplanationPhrases(body,q.key.map(n=>q.choices[n-1]));
  const explanationSource=q.studyNote?'根据官方答案整理的中文说明':q.whyZh?'公团韩文解析 · 中文机器翻译':q.whyKo?'公团韩文原解析':'';
- return ` <div class="callout answer-explanation">${explanationAnswerSummary(q)}
+ return ` <div class="callout answer-explanation"><div class="explanation-heading"><h3>答案解析</h3></div>
  <section class="review-explain-section"><h4>题目在问什么</h4><p class="review-plain-question">${escape(window.LICENSE_PLAIN?.[bank]?.[q.id-1]?.[0]||q.stem)}</p></section>
  <section class="review-explain-section review-basis"><h4>判断依据</h4>
  ${mismatch?'<p class="muted">本题中韩题库选项编号有差异。评分依据中文版答案。</p>':''}
