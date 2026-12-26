@@ -673,7 +673,7 @@ function reviewChoiceFeedback(bank,q,answer){
  const missed=q.key.filter(n=>!answer.includes(n));
  const reasons=carWrongChoiceReasons[q.id]&&matchesOriginalCarQuestion(bank,q)?carWrongChoiceReasons[q.id]:null;
  return `<section class="choice-feedback"><h4>${wrong.length?'我的选项为什么错了':'这题还漏选了什么'}</h4>
- ${wrong.length?`<ul>${wrong.map(n=>`<li><strong>${marks[n-1]} ${escape(q.choices[n-1])}</strong><p>${escape(reasons?.[n]||choiceContrast(q,n))}</p></li>`).join('')}</ul>`:''}
+ ${wrong.length?`<ul>${wrong.map(n=>`<li><div class="feedback-selection"><span class="feedback-selection-label">你误选</span><strong>${marks[n-1]} ${escape(q.choices[n-1])}</strong></div><p class="feedback-reason">${escape(reasons?.[n]||choiceContrast(q,n))}</p></li>`).join('')}</ul>`:''}
  ${q.key.length>1&&missed.length?`<p>${wrong.length?'另外还要选':'你已选的选项符合题意，还需要选'} <strong>${label(missed)}</strong>。</p>`:''}
  ${q.key.length>1&&missed.some(n=>reasons?.[n])?`<ul>${missed.filter(n=>reasons[n]).map(n=>`<li><strong>${marks[n-1]}</strong> ${escape(reasons[n])}</li>`).join('')}</ul>`:''}
  </section>`;
@@ -702,10 +702,14 @@ function reviewGuide(bank,q){
  const match=[clean(q.stem),q.choices.map(clean),q.key,clean(q.note),q.image||'',String(q.video??'')];
  return reviewGuideIndex.get(JSON.stringify(match));
 }
+function explanationAnswerSummary(q){
+ return `<div class="explanation-heading"><h3>为什么选 ${label(q.key)}</h3></div>
+ <div class="explanation-answer"><span class="explanation-answer-label">正确答案</span><div>${q.key.map(n=>`<p><span class="explanation-answer-number">${marks[n-1]}</span><strong>${escape(q.choices[n-1])}</strong></p>`).join('')}</div></div>`;
+}
 function guidedAnswerExplanation(bank,q,answer,guide){
  const format=text=>explanationParagraphs(text,guide.highlights);
  const plain=window.LICENSE_PLAIN?.[bank]?.[q.id-1];
- return `<section class="callout answer-explanation detailed-review"><h3>为什么选 ${label(q.key)}</h3>
+ return `<section class="callout answer-explanation detailed-review">${explanationAnswerSummary(q)}
  <section class="review-explain-section"><h4>题目在问什么</h4><p>${escape(guide.ask)}</p></section>
  ${guide.terms.length?`<dl class="review-terms">${guide.terms.map(([term,meaning])=>`<dt>${escape(term)}</dt><dd>${escape(meaning)}</dd>`).join('')}</dl>`:''}
  <section class="review-explain-section"><h4>先记住这个判断依据</h4><div class="explanation-text">${format(guide.rule)}</div></section>
@@ -737,11 +741,11 @@ function answerExplanation(bank,q,answer){
  const body=detailedExplanation||explanation;
  const highlights=detailedExplanation?carOldReviewHighlights[q.id]:matchingExplanationPhrases(body,q.key.map(n=>q.choices[n-1]));
  const explanationSource=q.studyNote?'根据官方答案整理的中文说明':q.whyZh?'公团韩文解析 · 中文机器翻译':q.whyKo?'公团韩文原解析':'';
- return ` <div class="callout answer-explanation"><h3>为什么选 ${label(q.key)}</h3>
+ return ` <div class="callout answer-explanation">${explanationAnswerSummary(q)}
  <section class="review-explain-section"><h4>题目在问什么</h4><p class="review-plain-question">${escape(window.LICENSE_PLAIN?.[bank]?.[q.id-1]?.[0]||q.stem)}</p></section>
- <h4 class="review-basis-title">判断依据</h4>
+ <section class="review-explain-section review-basis"><h4>判断依据</h4>
  ${mismatch?'<p class="muted">本题中韩题库选项编号有差异。评分依据中文版答案。</p>':''}
- <div class="explanation-text">${explanationParagraphs(body,highlights)}</div>
+ <div class="explanation-text">${explanationParagraphs(body,highlights)}</div></section>
  ${reviewChoiceFeedback(bank,q,answer)}
  <details class="explanation-reference"><summary>题库参考与出处</summary>
  ${explanationSource?`<p class="muted">${explanationSource}</p>`:''}
