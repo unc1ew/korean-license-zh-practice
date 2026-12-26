@@ -702,9 +702,12 @@ function reviewGuide(bank,q){
  const match=[clean(q.stem),q.choices.map(clean),q.key,clean(q.note),q.image||'',String(q.video??'')];
  return reviewGuideIndex.get(JSON.stringify(match));
 }
+function explanationAnswerSummary(q){
+ return `<div class="explanation-answer"><span class="explanation-answer-label">正确答案</span><div>${q.key.map(n=>`<p><span class="explanation-answer-number">${marks[n-1]}</span><strong>${escape(q.choices[n-1])}</strong></p>`).join('')}</div></div>`;
+}
 function guidedAnswerExplanation(bank,q,answer,guide){
  const format=text=>explanationParagraphs(text,guide.highlights,false);
- return `<section class="callout answer-explanation detailed-review"><div class="explanation-heading"><h3>答案解析</h3></div>
+ return `<section class="callout answer-explanation detailed-review">${explanationAnswerSummary(q)}
  <section class="review-explain-section"><h4>题目在问什么</h4><p>${escape(guide.ask)}</p></section>
  ${guide.terms.length?`<dl class="review-terms">${guide.terms.map(([term,meaning])=>`<dt>${escape(term)}</dt><dd>${escape(meaning)}</dd>`).join('')}</dl>`:''}
  <section class="review-explain-section"><h4>先记住这个判断依据</h4><div class="explanation-text">${format(guide.rule)}</div></section>
@@ -737,7 +740,7 @@ function answerExplanation(bank,q,answer){
  const body=detailedExplanation||explanation;
  const highlights=detailedExplanation?carOldReviewHighlights[q.id]:matchingExplanationPhrases(body,q.key.map(n=>q.choices[n-1]));
  const explanationSource=q.studyNote?'根据官方答案整理的中文说明':q.whyZh?'公团韩文解析 · 中文机器翻译':q.whyKo?'公团韩文原解析':'';
- return ` <div class="callout answer-explanation"><div class="explanation-heading"><h3>答案解析</h3></div>
+ return ` <div class="callout answer-explanation">${explanationAnswerSummary(q)}
  <section class="review-explain-section"><h4>题目在问什么</h4><p class="review-plain-question">${escape(window.LICENSE_PLAIN?.[bank]?.[q.id-1]?.[0]||q.stem)}</p></section>
  <section class="review-explain-section review-basis"><h4>判断依据</h4>
  ${mismatch?'<p class="muted">本题中韩题库选项编号有差异。评分依据中文版答案。</p>':''}
@@ -759,7 +762,6 @@ function detail(){
  const nextButton=`<div class="detail-next"><button class="primary" data-action="detail-next" ${selectedDetail.index>=selectedDetail.list.length-1?'disabled':''}>下一题 →</button></div>`;
  return `<div class="section-head"><h1>错题解析</h1>${backButton}</div>
  <section class="card"><div class="q-head"><span>${selectedDetail.marked?'已标记题目':d.ok?'答对':'错题记录'}</span>${selectedDetail.marked?'<button data-action="remove-mark">取消标记</button>':d.ok?'':`<span class="tag">${d.count>=2?'反复错 · ':''}累计错 ${d.count} 次</span>`}</div>${question(d.bank,q,d.answer,true,'','',nextButton)}
- <div class="callout ${d.count>=2?'repeat':''}"><h3>${selectedDetail.marked||pickedRight(q,d.answer)?'本次作答':'你错在哪里'}</h3><p>你的选项 ${label(d.answer)} ｜ 官方答案 ${label(q.key)}</p></div>
  ${answerExplanation(d.bank,q,d.answer)}
  ${reviewMemory(d.bank,q)}<div class="actions detail-actions">${backButton}<button class="primary" data-action="review-one" data-bank="${d.bank}" data-id="${d.id}">重练这道题</button></div></section>`;
 }
@@ -790,7 +792,6 @@ function practice(){
  const feedback=answered?`<section class="practice-feedback" aria-labelledby="practice-feedback-title">
  <div class="section-head"><h2 id="practice-feedback-title" tabindex="-1" class="${pickedRight(q,practiceAnswer(item))?'pass':'fail'}">${pickedRight(q,practiceAnswer(item))?'答对了':'答错了'}</h2>
  ${at<list.length-1?`<button class="primary" data-action="practice-jump" data-id="${at+1}">下一题</button>`:'<button class="primary" data-action="practice-submit">完成本轮并查看统计</button>'}</div>
- <p>你的选项 ${label(practiceAnswer(item))} ｜ 官方答案 ${label(q.key)}</p>
  ${answerExplanation(item.bank,q,practiceAnswer(item))}</section>`:'';
  return `<div class="section-head"><h1>${numbers?'数字题专项练习':'错题重练'}</h1><a href="#${escape(review.origin||'mistakes')}" class="button">${numbers?'返回数字专项':'返回错题本'}</a></div><section class="card">
  ${question(item.bank,q,practiceAnswer(item),answered,navigator,`本轮 ${at+1}/${list.length} · 选 ${q.key.length} 项`,feedback,controls)}</section>`;

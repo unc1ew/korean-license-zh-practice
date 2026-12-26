@@ -103,3 +103,13 @@ test('inline option references in authored notes remain readable sentences',()=>
  assert(!note.includes('option-explanation'));
  assert(note.replace(/<[^>]*>/g,'').includes('原解析“③、④为停车理由”是错译'));
 });
+
+test('review keeps the green official answer panel without repeated answer headings',()=>{
+ const q=banks['car-new'][1102],html=sandbox.answerExplanation('car-new',q,[3,4]);
+ assert(html.includes('class="explanation-answer"'));
+ assert.equal((html.match(/class="explanation-answer-number"/g)||[]).length,2);
+ assert(!html.includes('为什么选'));assert(!html.includes('<h3>答案解析</h3>'));
+ sandbox.review={list:[{bank:'car-new',id:1103}],at:0,answers:{'car-new:1103':[3,4]},origin:'mistakes'};
+ assert(!sandbox.practice().includes('你的选项'));
+ assert(sandbox.practice().includes('class="explanation-answer"'));
+});
